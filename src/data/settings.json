@@ -1,0 +1,42 @@
+{
+  "_comment": "Site appearance/content settings — editable in the admin panel (/admin) or by hand. Announcement bar + hero slides + testimonials.",
+  "announcement": "Free consultation on WhatsApp | Custom orders accepted",
+  "heroSlides": [
+    {
+      "image": "/products/hero-1.jpg",
+      "heading": "Hallmarked Silver Idols for Your Pooja Room",
+      "subheading": "Lakshmi, Balaji & Ganesha hand-crafted in 92.5 sterling silver. Weigh it, love it, take it home.",
+      "link": "/category/silver"
+    },
+    {
+      "image": "/products/hero-2.jpg",
+      "heading": "Thanjavur Gold-Foil Paintings, Made the Traditional Way",
+      "subheading": "22 kt gold foil with cut-glass inlay and hand-carved teak frames — from our gallery in Kolar.",
+      "link": "/category/thanjavur-painting"
+    },
+    {
+      "image": "/products/hero-3.jpg",
+      "heading": "Ganesha for Every Doorstep and Desk",
+      "subheading": "From swing-mandap jhulas to entrance wall-hangings and urli bowls — the elephant god of good beginnings.",
+      "link": "/shop?god=ganesha"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Sowmya R., Kolar",
+      "text": "Bought a 22 kt gold-foil Balaji Thanjavur painting for our new home. The finishing is far better than what I saw in Bengaluru malls — and I could pay after confirming everything on WhatsApp. Superb experience."
+    },
+    {
+      "name": "Manjunath G., Bangarpet",
+      "text": "Ordered a 6 inch hallmarked Lakshmi idol with my mother's name plate. WhatsApp ordering was simple, they shared an actual photo of the idol before delivery. My family can barely tell a difference from a temple!"
+    },
+    {
+      "name": "Chaitra & Vinay, Malur",
+      "text": "They restored a broken brass kuthu vilakku that belonged to my grandmother — no charge for the polishing. Achyutha Art Gallery treats devotional items with respect and love. Forever customer."
+    },
+    {
+      "name": "Deepa H., Kolar Gold Fields",
+      "text": "Gifted the German silver pooja hamper to relatives during Deepavali. Everyone asked where I got it! Neat packing, on-time home delivery, very fair prices."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="96" viewBox="0 0 360 96" role="img" aria-label="Achyutha Art Gallery logo — golden temple gopuram">
+  <defs>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F9B233"/>
+      <stop offset="1" stop-color="#FFD54A"/>
+    </linearGradient>
+    <linearGradient id="goldWord" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D98B16"/>
+      <stop offset="0.5" stop-color="#F9B233"/>
+      <stop offset="1" stop-color="#FFD54A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Temple gopuram mark -->
+  <g>
+    <!-- base -->
+    <rect x="24" y="76" width="48" height="6" rx="3" fill="url(#goldGrad)"/>
+    <!-- tiered gopuram -->
+    <path d="M28 76 L68 76 L64 64 L32 64 Z" fill="url(#goldGrad)"/>
+    <path d="M33 64 L63 64 L60 54 L36 54 Z" fill="url(#goldGrad)"/>
+    <path d="M37 54 L59 54 L56.5 45 L39.5 45 Z" fill="url(#goldGrad)"/>
+    <path d="M41 45 L55 45 L53 37 L43 37 Z" fill="url(#goldGrad)"/>
+    <!-- kalasha finial -->
+    <circle cx="48" cy="31" r="4.5" fill="url(#goldGrad)"/>
+    <path d="M48 22 L48 27" stroke="url(#goldGrad)" stroke-width="3" stroke-linecap="round"/>
+    <!-- doorway -->
+    <path d="M42 76 L42 66 C42 62 54 62 54 66 L54 76 Z" fill="#5B1A18"/>
+    <!-- tier window dots -->
+    <circle cx="40" cy="59" r="1.7" fill="#5B1A18"/><circle cx="48" cy="59" r="1.7" fill="#5B1A18"/><circle cx="56" cy="59" r="1.7" fill="#5B1A18"/>
+    <circle cx="44.5" cy="49.5" r="1.5" fill="#5B1A18"/><circle cx="51.5" cy="49.5" r="1.5" fill="#5B1A18"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="88" y="44" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="bold" fill="url(#goldWord)">Achyutha</text>
+  <text x="90" y="70" font-family="Georgia, 'Times New Roman', serif" font-size="16" letter-spacing="2" fill="#5B1A18">ART GALLERY</text>
+  <rect x="90" y="78" width="152" height="3" rx="1.5" fill="url(#goldGrad)"/>
+</svg>

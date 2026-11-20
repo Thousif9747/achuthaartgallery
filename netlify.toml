@@ -1,0 +1,14 @@
+# Netlify configuration for Achyutha Art Gallery (fully static Next.js export)
+[build]
+  command = "npm run build"
+  publish = "out"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Pretty URL for the admin panel
+[[redirects]]
+  from = "/admin"
+  to = "/admin/"
+  status = 301
+  force = false

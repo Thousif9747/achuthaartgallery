@@ -1,0 +1,3972 @@
+{
+  "_comment": "Product catalogue for Achyutha Art Gallery. Editable by hand (validate with `npm run validate-data`) or via the admin panel at /admin. See src/lib/types.ts for the exact shape.",
+  "products": [
+    {
+      "id": "AG-261120-B01",
+      "slug": "venkateswara-gold-arch-framed-artwork",
+      "name": "Venkateswara Gold-Arch Framed Artwork",
+      "category": "devotional-frames",
+      "deity": "venkateswara",
+      "price": 6490,
+      "samplePrice": true,
+      "material": "Gold-tone framed artwork",
+      "images": [
+        "/products/venkateswara-gold-arch-framed-artwork-1.webp",
+        "/products/venkateswara-gold-arch-framed-artwork-2.webp"
+      ],
+      "imageCrops": [
+        [
+          24,
+          1,
+          8,
+          0
+        ],
+        [
+          32,
+          0,
+          7,
+          0
+        ]
+      ],
+      "shortDescription": "Venkateswara stands beneath a gilded arch with green accents.",
+      "description": "A dark frame surrounds the detailed devotional composition.",
+      "tags": [
+        "devotional frames",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B02",
+      "slug": "venkateswara-with-pink-canopy-framed-artwork",
+      "name": "Venkateswara with Pink Canopy Framed Artwork",
+      "category": "devotional-frames",
+      "deity": "venkateswara",
+      "price": 6950,
+      "samplePrice": true,
+      "material": "Gold-tone framed artwork",
+      "images": [
+        "/products/venkateswara-with-pink-canopy-framed-artwork-1.webp",
+        "/products/venkateswara-with-pink-canopy-framed-artwork-2.webp"
+      ],
+      "imageCrops": [
+        [
+          19,
+          0,
+          11,
+          0
+        ],
+        [
+          27,
+          0,
+          9,
+          0
+        ]
+      ],
+      "shortDescription": "Venkateswara is shown beneath a pink canopy and a decorative gold-toned border.",
+      "description": "Coloured accents pick out the jewellery and ornaments.",
+      "tags": [
+        "devotional frames",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B03",
+      "slug": "standing-deity-with-slim-gold-arch-frame",
+      "name": "Standing Deity with Slim Gold Arch Frame",
+      "category": "devotional-frames",
+      "deity": "other",
+      "price": 5490,
+      "samplePrice": true,
+      "material": "Gold-tone framed artwork",
+      "images": [
+        "/products/standing-deity-with-slim-gold-arch-frame-1.webp",
+        "/products/standing-deity-with-slim-gold-arch-frame-2.webp"
+      ],
+      "imageCrops": [
+        [
+          26,
+          0,
+          2,
+          0
+        ],
+        [
+          22,
+          0,
+          14,
+          0
+        ]
+      ],
+      "shortDescription": "A standing figure is centred beneath a narrow gilded arch.",
+      "description": "The dark background emphasizes the crown, ornaments and green accents.",
+      "tags": [
+        "devotional frames",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B04",
+      "slug": "radha-krishna-artwork-on-a-pink-background",
+      "name": "Radha Krishna Artwork on a Pink Background",
+      "category": "devotional-frames",
+      "deity": "krishna",
+      "price": 3200,
+      "samplePrice": true,
+      "material": "Framed artwork",
+      "images": [
+        "/products/radha-krishna-artwork-on-a-pink-background-1.webp"
+      ],
+      "imageCrops": [
+        [
+          26,
+          0,
+          10,
+          0
+        ]
+      ],
+      "shortDescription": "Radha and Krishna appear together against a vivid pink background.",
+      "description": "The composition pairs patterned clothing with a dark border.",
+      "tags": [
+        "devotional frames",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B05",
+      "slug": "saraswati-with-veena-in-a-gold-tone-border",
+      "name": "Saraswati with Veena in a Gold-Tone Border",
+      "category": "devotional-frames",
+      "deity": "other",
+      "price": 4900,
+      "samplePrice": true,
+      "material": "Gold-tone framed artwork",
+      "images": [
+        "/products/saraswati-with-veena-in-a-gold-tone-border-1.webp"
+      ],
+      "imageCrops": [
+        [
+          19,
+          0,
+          15,
+          0
+        ]
+      ],
+      "shortDescription": "Saraswati sits with her veena against a dark background.",
+      "description": "An ornate gold-toned border frames the seated figure.",
+      "tags": [
+        "devotional frames",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B06",
+      "slug": "seated-goddess-with-white-elephants-frame",
+      "name": "Seated Goddess with White Elephants Frame",
+      "category": "devotional-frames",
+      "deity": "lakshmi",
+      "price": 5250,
+      "samplePrice": true,
+      "material": "Gold-tone framed artwork",
+      "images": [
+        "/products/seated-goddess-with-white-elephants-frame-1.webp"
+      ],
+      "imageCrops": [
+        [
+          22,
+          0,
+          20,
+          0
+        ]
+      ],
+      "shortDescription": "A seated goddess in red is flanked by white elephants.",
+      "description": "Gold-toned details and a cream inner border frame the composition.",
+      "tags": [
+        "devotional frames",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B07",
+      "slug": "devotional-scene-with-red-arch",
+      "name": "Devotional Scene with Red Arch",
+      "category": "devotional-frames",
+      "deity": "other",
+      "price": 3850,
+      "samplePrice": true,
+      "material": "Gold-tone framed artwork",
+      "images": [
+        "/products/devotional-scene-with-red-arch-1.webp"
+      ],
+      "imageCrops": [
+        [
+          27,
+          12,
+          27,
+          14
+        ]
+      ],
+      "shortDescription": "A framed devotional scene sits beneath a red and gold-toned arch.",
+      "description": "The small framed composition uses a dark outer border.",
+      "tags": [
+        "devotional frames",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B08",
+      "slug": "devotional-ensemble-with-green-and-red-accents",
+      "name": "Devotional Ensemble with Green and Red Accents",
+      "category": "devotional-frames",
+      "deity": "other",
+      "price": 4250,
+      "samplePrice": true,
+      "material": "Gold-tone framed artwork",
+      "images": [
+        "/products/devotional-ensemble-with-green-and-red-accents-1.webp"
+      ],
+      "imageCrops": [
+        [
+          36,
+          1,
+          18,
+          10
+        ]
+      ],
+      "shortDescription": "Several devotional figures are arranged in a compact framed scene.",
+      "description": "Green and red details contrast with the dark border.",
+      "tags": [
+        "devotional frames",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B09",
+      "slug": "temple-deity-with-red-canopy-frame",
+      "name": "Temple Deity with Red Canopy Frame",
+      "category": "devotional-frames",
+      "deity": "other",
+      "price": 4600,
+      "samplePrice": true,
+      "material": "Gold-tone framed artwork",
+      "images": [
+        "/products/temple-deity-with-red-canopy-frame-1.webp"
+      ],
+      "imageCrops": [
+        [
+          35,
+          5,
+          17,
+          5
+        ]
+      ],
+      "shortDescription": "A temple deity is depicted beneath a red canopy inside a dark frame.",
+      "description": "Gold-toned detailing outlines the central composition.",
+      "tags": [
+        "devotional frames",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B10",
+      "slug": "standing-deity-with-green-drapery-frame",
+      "name": "Standing Deity with Green Drapery Frame",
+      "category": "devotional-frames",
+      "deity": "other",
+      "price": 4800,
+      "samplePrice": true,
+      "material": "Gold-tone framed artwork",
+      "images": [
+        "/products/standing-deity-with-green-drapery-frame-1.webp"
+      ],
+      "imageCrops": [
+        [
+          23,
+          0,
+          23,
+          0
+        ]
+      ],
+      "shortDescription": "A standing devotional figure wears green drapery with pink accents.",
+      "description": "A light inner border separates the artwork from its dark frame.",
+      "tags": [
+        "devotional frames",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B11",
+      "slug": "seated-ganesha-on-a-red-platform-frame",
+      "name": "Seated Ganesha on a Red Platform Frame",
+      "category": "devotional-frames",
+      "deity": "ganesha",
+      "price": 4750,
+      "samplePrice": true,
+      "material": "Gold-tone framed artwork",
+      "images": [
+        "/products/seated-ganesha-on-a-red-platform-frame-1.webp"
+      ],
+      "imageCrops": [
+        [
+          23,
+          0,
+          21,
+          0
+        ]
+      ],
+      "shortDescription": "A seated Ganesha figure rests on a red platform.",
+      "description": "Gold-toned ornament and a cream mount frame the scene.",
+      "tags": [
+        "devotional frames",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B12",
+      "slug": "gold-accent-devotional-ensemble-with-red-seat",
+      "name": "Gold-Accent Devotional Ensemble with Red Seat",
+      "category": "devotional-frames",
+      "deity": "other",
+      "price": 6950,
+      "samplePrice": true,
+      "material": "Gold-tone framed artwork",
+      "images": [
+        "/products/gold-accent-devotional-ensemble-with-red-seat-1.webp",
+        "/products/gold-accent-devotional-ensemble-with-red-seat-2.webp"
+      ],
+      "imageCrops": [
+        [
+          22,
+          0,
+          20,
+          0
+        ],
+        [
+          22,
+          0,
+          19,
+          0
+        ]
+      ],
+      "shortDescription": "A richly ornamented group of figures surrounds a central red seat.",
+      "description": "Gold-toned details and a dark carved-look border organize the scene.",
+      "tags": [
+        "devotional frames",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B13",
+      "slug": "standing-devotional-figures-on-a-red-platform",
+      "name": "Standing Devotional Figures on a Red Platform",
+      "category": "devotional-frames",
+      "deity": "other",
+      "price": 6600,
+      "samplePrice": true,
+      "material": "Gold-tone framed artwork",
+      "images": [
+        "/products/standing-devotional-figures-on-a-red-platform-1.webp",
+        "/products/standing-devotional-figures-on-a-red-platform-2.webp"
+      ],
+      "imageCrops": [
+        [
+          15,
+          0,
+          28,
+          0
+        ],
+        [
+          16,
+          0,
+          26,
+          0
+        ]
+      ],
+      "shortDescription": "Standing figures share a red platform beneath a gold-toned arch.",
+      "description": "Green and red garments contrast with the dark background.",
+      "tags": [
+        "devotional frames",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B14",
+      "slug": "saffron-robed-saint-under-a-gold-arch",
+      "name": "Saffron-Robed Saint under a Gold Arch",
+      "category": "devotional-frames",
+      "deity": "other",
+      "price": 5900,
+      "samplePrice": true,
+      "material": "Gold-tone framed artwork",
+      "images": [
+        "/products/saffron-robed-saint-under-a-gold-arch-1.webp"
+      ],
+      "imageCrops": [
+        [
+          16,
+          0,
+          22,
+          0
+        ]
+      ],
+      "shortDescription": "A seated saint in saffron appears below a gold-toned canopy.",
+      "description": "The dark frame surrounds a green and gold-toned foreground.",
+      "tags": [
+        "devotional frames",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B15",
+      "slug": "krishna-devotional-group-artwork",
+      "name": "Krishna Devotional Group Artwork",
+      "category": "devotional-frames",
+      "deity": "krishna",
+      "price": 6450,
+      "samplePrice": true,
+      "material": "Gold-tone framed artwork",
+      "images": [
+        "/products/krishna-devotional-group-artwork-1.webp"
+      ],
+      "imageCrops": [
+        [
+          13,
+          0,
+          19,
+          0
+        ]
+      ],
+      "shortDescription": "A blue-toned Krishna figure is shown with companions beneath a decorative canopy.",
+      "description": "The framed scene uses green and red accents.",
+      "tags": [
+        "devotional frames",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B16",
+      "slug": "temple-deity-with-green-canopy-frame",
+      "name": "Temple Deity with Green Canopy Frame",
+      "category": "devotional-frames",
+      "deity": "other",
+      "price": 6100,
+      "samplePrice": true,
+      "material": "Gold-tone framed artwork",
+      "images": [
+        "/products/temple-deity-with-green-canopy-frame-1.webp"
+      ],
+      "imageCrops": [
+        [
+          13,
+          0,
+          23,
+          0
+        ]
+      ],
+      "shortDescription": "A standing devotional figure is framed by a green canopy and gold-toned pillars.",
+      "description": "A red platform forms the base of the composition.",
+      "tags": [
+        "devotional frames",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B17",
+      "slug": "paired-temple-deities-in-an-ornate-frame",
+      "name": "Paired Temple Deities in an Ornate Frame",
+      "category": "devotional-frames",
+      "deity": "other",
+      "price": 7800,
+      "samplePrice": true,
+      "material": "Gold-tone framed artwork",
+      "images": [
+        "/products/paired-temple-deities-in-an-ornate-frame-1.webp",
+        "/products/paired-temple-deities-in-an-ornate-frame-2.webp"
+      ],
+      "imageCrops": [
+        [
+          7,
+          21,
+          0,
+          7
+        ],
+        [
+          0,
+          19,
+          0,
+          4
+        ]
+      ],
+      "shortDescription": "Two devotional figures stand side by side beneath a shared decorative canopy.",
+      "description": "Green and red accents distinguish the two figures.",
+      "tags": [
+        "devotional frames",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B18",
+      "slug": "seated-deity-relief-on-red",
+      "name": "Seated Deity Relief on Red",
+      "category": "devotional-frames",
+      "deity": "other",
+      "price": 3250,
+      "samplePrice": true,
+      "material": "Framed relief",
+      "images": [
+        "/products/seated-deity-relief-on-red-1.webp"
+      ],
+      "imageCrops": [
+        [
+          18,
+          0,
+          4,
+          0
+        ]
+      ],
+      "shortDescription": "A dark relief of a seated deity is mounted on a red background.",
+      "description": "Repeating small motifs line the lower edge of the framed display.",
+      "tags": [
+        "devotional frames",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B19",
+      "slug": "standing-deity-relief-on-red",
+      "name": "Standing Deity Relief on Red",
+      "category": "devotional-frames",
+      "deity": "other",
+      "price": 3450,
+      "samplePrice": true,
+      "material": "Framed relief",
+      "images": [
+        "/products/standing-deity-relief-on-red-1.webp"
+      ],
+      "imageCrops": [
+        [
+          18,
+          0,
+          5,
+          0
+        ]
+      ],
+      "shortDescription": "A standing devotional figure is shown in dark relief against red.",
+      "description": "The framed display has a row of small decorative forms along the base.",
+      "tags": [
+        "devotional frames",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B20",
+      "slug": "green-and-gold-ganesha-frame",
+      "name": "Green and Gold Ganesha Frame",
+      "category": "devotional-frames",
+      "deity": "ganesha",
+      "price": 3950,
+      "samplePrice": true,
+      "material": "Gold-tone framed artwork",
+      "images": [
+        "/products/green-and-gold-ganesha-frame-1.webp"
+      ],
+      "imageCrops": [
+        [
+          22,
+          0,
+          26,
+          0
+        ]
+      ],
+      "shortDescription": "Seated Ganesha is shown within a gold-toned border.",
+      "description": "The compact composition is set against a dark frame.",
+      "tags": [
+        "devotional frames",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B21",
+      "slug": "goddess-on-pink-lotus-framed-artwork",
+      "name": "Goddess on Pink Lotus Framed Artwork",
+      "category": "devotional-frames",
+      "deity": "lakshmi",
+      "price": 4150,
+      "samplePrice": true,
+      "material": "Gold-tone framed artwork",
+      "images": [
+        "/products/goddess-on-pink-lotus-framed-artwork-1.webp"
+      ],
+      "imageCrops": [
+        [
+          15,
+          0,
+          27,
+          0
+        ]
+      ],
+      "shortDescription": "A seated goddess rests on a vivid pink lotus.",
+      "description": "Gold-toned details and a dark background frame the central figure.",
+      "tags": [
+        "devotional frames",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B22",
+      "slug": "gold-arch-devotional-display-frame",
+      "name": "Gold-Arch Devotional Display Frame",
+      "category": "devotional-frames",
+      "deity": "other",
+      "price": 5700,
+      "samplePrice": true,
+      "material": "Gold-tone framed artwork",
+      "images": [
+        "/products/gold-arch-devotional-display-frame-1.webp"
+      ],
+      "imageCrops": [
+        [
+          19,
+          0,
+          7,
+          0
+        ]
+      ],
+      "shortDescription": "A standing devotional figure appears beneath a decorative arch on a black ground.",
+      "description": "The reflective frame is shown at a slight angle.",
+      "tags": [
+        "devotional frames",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B23",
+      "slug": "shiva-with-nandi-framed-artwork",
+      "name": "Shiva with Nandi Framed Artwork",
+      "category": "devotional-frames",
+      "deity": "shiva",
+      "price": 4200,
+      "samplePrice": true,
+      "material": "Framed artwork",
+      "images": [
+        "/products/shiva-with-nandi-framed-artwork-1.webp"
+      ],
+      "imageCrops": [
+        [
+          24,
+          0,
+          11,
+          0
+        ]
+      ],
+      "shortDescription": "A blue-toned Shiva appears beside white Nandi.",
+      "description": "The cool-toned background emphasizes the figures at the centre.",
+      "tags": [
+        "devotional frames",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B24",
+      "slug": "seated-figure-in-red-framed-artwork",
+      "name": "Seated Figure in Red Framed Artwork",
+      "category": "devotional-frames",
+      "deity": "other",
+      "price": 2450,
+      "samplePrice": true,
+      "material": "Framed artwork",
+      "images": [
+        "/products/seated-figure-in-red-framed-artwork-1.webp"
+      ],
+      "imageCrops": [
+        [
+          28,
+          0,
+          16,
+          0
+        ]
+      ],
+      "shortDescription": "A seated figure in red and green is shown on a light ground.",
+      "description": "The narrow light-toned frame makes the isolated figure the focus.",
+      "tags": [
+        "devotional frames",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B25",
+      "slug": "warm-tone-figure-study-in-a-light-frame",
+      "name": "Warm-Tone Figure Study in a Light Frame",
+      "category": "devotional-frames",
+      "deity": "other",
+      "price": 2450,
+      "samplePrice": true,
+      "material": "Framed artwork",
+      "images": [
+        "/products/warm-tone-figure-study-in-a-light-frame-1.webp"
+      ],
+      "imageCrops": [
+        [
+          27,
+          0,
+          17,
+          0
+        ]
+      ],
+      "shortDescription": "A warm orange and red figure study is mounted inside a light-toned frame.",
+      "description": "Darker background details define the outline.",
+      "tags": [
+        "devotional frames",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B26",
+      "slug": "small-durga-with-big-cat-mount",
+      "name": "Small Durga with Big-Cat Mount",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 1250,
+      "samplePrice": true,
+      "material": "Gold-tone metal",
+      "images": [
+        "/products/small-durga-with-big-cat-mount-1.webp"
+      ],
+      "imageCrops": [
+        [
+          32,
+          20,
+          35,
+          16
+        ]
+      ],
+      "shortDescription": "Durga is shown seated on a sculpted big-cat mount.",
+      "description": "Raised patterns pick out the figure, ornaments and animal beneath it.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B27",
+      "slug": "miniature-deity-group-on-a-low-pedestal",
+      "name": "Miniature Deity Group on a Low Pedestal",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 1850,
+      "samplePrice": true,
+      "material": "Gold-tone metal",
+      "images": [
+        "/products/miniature-deity-group-on-a-low-pedestal-1.webp"
+      ],
+      "imageCrops": [
+        [
+          31,
+          9,
+          35,
+          4
+        ]
+      ],
+      "shortDescription": "A row of small devotional figures shares a low rectangular pedestal.",
+      "description": "The raised profiles and ornaments catch the light.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B28",
+      "slug": "oval-deity-relief-on-footed-stand",
+      "name": "Oval Deity Relief on Footed Stand",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 1550,
+      "samplePrice": true,
+      "material": "Gold-tone metal",
+      "images": [
+        "/products/oval-deity-relief-on-footed-stand-1.webp"
+      ],
+      "imageCrops": [
+        [
+          28,
+          18,
+          29,
+          16
+        ]
+      ],
+      "shortDescription": "An oval devotional relief sits on a turned footed stand.",
+      "description": "An ornamental border surrounds the raised figure.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B29",
+      "slug": "decorative-branching-tree-figurine",
+      "name": "Decorative Branching Tree Figurine",
+      "category": "gifts",
+      "deity": "other",
+      "price": 1650,
+      "samplePrice": true,
+      "material": "Gold-tone metal",
+      "images": [
+        "/products/decorative-branching-tree-figurine-1.webp"
+      ],
+      "imageCrops": [
+        [
+          35,
+          13,
+          31,
+          11
+        ]
+      ],
+      "shortDescription": "A compact tree has a dense canopy of branching leaves.",
+      "description": "A short base lets it stand on a shelf or tabletop.",
+      "tags": [
+        "gifts",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B30",
+      "slug": "antique-tone-cow-and-calf-miniature",
+      "name": "Antique-Tone Cow and Calf Miniature",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 1450,
+      "samplePrice": true,
+      "material": "Antique-tone metal",
+      "images": [
+        "/products/antique-tone-cow-and-calf-miniature-1.webp"
+      ],
+      "imageCrops": [
+        [
+          39,
+          14,
+          32,
+          16
+        ]
+      ],
+      "shortDescription": "A cow-and-calf motif is mounted on a low base.",
+      "description": "The darker finish brings out the relief along the animals and platform.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B31",
+      "slug": "small-seated-deity-on-a-round-base",
+      "name": "Small Seated Deity on a Round Base",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 750,
+      "samplePrice": true,
+      "material": "Antique-tone metal",
+      "images": [
+        "/products/small-seated-deity-on-a-round-base-1.webp"
+      ],
+      "imageCrops": [
+        [
+          37,
+          22,
+          29,
+          24
+        ]
+      ],
+      "shortDescription": "A small seated devotional figure rests on a round pedestal.",
+      "description": "The reddish antique tone highlights simple relief details.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B32",
+      "slug": "antique-tone-deity-with-tall-crown",
+      "name": "Antique-Tone Deity with Tall Crown",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 990,
+      "samplePrice": true,
+      "material": "Antique-tone metal",
+      "images": [
+        "/products/antique-tone-deity-with-tall-crown-1.webp",
+        "/products/miniature-deity-on-a-tiered-pedestal-1.webp"
+      ],
+      "imageCrops": [
+        [
+          37,
+          18,
+          20,
+          19
+        ],
+        [
+          41,
+          22,
+          29,
+          22
+        ]
+      ],
+      "shortDescription": "A crowned devotional figure stands on a round base.",
+      "description": "Recessed details contrast with the warm highlights on the figure.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B34",
+      "slug": "miniature-ganesha-with-radiating-ornament",
+      "name": "Miniature Ganesha with Radiating Ornament",
+      "category": "pooja-idols",
+      "deity": "ganesha",
+      "price": 1150,
+      "samplePrice": true,
+      "material": "Antique-tone metal",
+      "images": [
+        "/products/miniature-ganesha-with-radiating-ornament-1.webp"
+      ],
+      "imageCrops": [
+        [
+          35,
+          18,
+          24,
+          21
+        ]
+      ],
+      "shortDescription": "Seated Ganesha has a decorative radiating silhouette.",
+      "description": "Raised decoration is visible around the base and figure.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B35",
+      "slug": "small-figural-idol-with-sculpted-base",
+      "name": "Small Figural Idol with Sculpted Base",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 1050,
+      "samplePrice": true,
+      "material": "Antique-tone metal",
+      "images": [
+        "/products/small-figural-idol-with-sculpted-base-1.webp"
+      ],
+      "imageCrops": [
+        [
+          32,
+          15,
+          25,
+          20
+        ]
+      ],
+      "shortDescription": "A warm-toned devotional figure stands on a sculpted base.",
+      "description": "The close view shows raised contours along the sides.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B36",
+      "slug": "miniature-deity-under-an-ornate-arch",
+      "name": "Miniature Deity under an Ornate Arch",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 3250,
+      "samplePrice": true,
+      "material": "Gold-tone metal",
+      "images": [
+        "/products/miniature-deity-under-an-ornate-arch-1.webp"
+      ],
+      "imageCrops": [
+        [
+          24,
+          0,
+          23,
+          0
+        ]
+      ],
+      "shortDescription": "A small figure sits inside a freestanding gold-toned arch.",
+      "description": "The curved border and broad base frame the open centre.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B37",
+      "slug": "cow-miniature-with-decorative-back-panel",
+      "name": "Cow Miniature with Decorative Back Panel",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 1390,
+      "samplePrice": true,
+      "material": "Antique-tone metal",
+      "images": [
+        "/products/cow-miniature-with-decorative-back-panel-1.webp"
+      ],
+      "imageCrops": [
+        [
+          34,
+          11,
+          29,
+          10
+        ]
+      ],
+      "shortDescription": "A small cow sculpture carries decorative relief across its back.",
+      "description": "A low base supports the animal for display.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B38",
+      "slug": "standing-devotional-miniature-with-drapery",
+      "name": "Standing Devotional Miniature with Drapery",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 1190,
+      "samplePrice": true,
+      "material": "Antique-tone metal",
+      "images": [
+        "/products/standing-devotional-miniature-with-drapery-1.webp"
+      ],
+      "imageCrops": [
+        [
+          30,
+          12,
+          20,
+          12
+        ]
+      ],
+      "shortDescription": "A slender standing figure has vertically patterned drapery.",
+      "description": "The darker finish also picks out the raised pedestal.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B39",
+      "slug": "dark-tone-standing-deity-with-scroll-details",
+      "name": "Dark-Tone Standing Deity with Scroll Details",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 2550,
+      "samplePrice": true,
+      "material": "Antique-tone metal",
+      "images": [
+        "/products/dark-tone-standing-deity-with-scroll-details-1.webp"
+      ],
+      "imageCrops": [
+        [
+          20,
+          0,
+          21,
+          0
+        ]
+      ],
+      "shortDescription": "A tall dark-toned figure is flanked by sculpted scroll details.",
+      "description": "Its small rectangular base anchors the upright silhouette.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B40",
+      "slug": "seated-deity-with-round-halo-pedestal",
+      "name": "Seated Deity with Round Halo Pedestal",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 2950,
+      "samplePrice": true,
+      "material": "Antique-tone metal",
+      "images": [
+        "/products/seated-deity-with-round-halo-pedestal-1.webp",
+        "/products/seated-deity-with-round-halo-pedestal-2.webp"
+      ],
+      "imageCrops": [
+        [
+          25,
+          0,
+          17,
+          0
+        ],
+        [
+          26,
+          0,
+          15,
+          0
+        ]
+      ],
+      "shortDescription": "A seated deity is framed by a textured round halo.",
+      "description": "The layered oval base carries a repeating ornamental pattern.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B41",
+      "slug": "devotional-swing-with-floral-canopy",
+      "name": "Devotional Swing with Floral Canopy",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 3450,
+      "samplePrice": true,
+      "material": "Gold-tone metal",
+      "images": [
+        "/products/devotional-swing-with-floral-canopy-1.webp"
+      ],
+      "imageCrops": [
+        [
+          22,
+          0,
+          23,
+          0
+        ]
+      ],
+      "shortDescription": "A small devotional figure sits on a swing beneath a floral canopy.",
+      "description": "Two posts and a broad base support the freestanding display.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B42",
+      "slug": "stylised-ganesha-with-fan-shaped-ears",
+      "name": "Stylised Ganesha with Fan-Shaped Ears",
+      "category": "pooja-idols",
+      "deity": "ganesha",
+      "price": 1490,
+      "samplePrice": true,
+      "material": "Gold-tone metal",
+      "images": [
+        "/products/stylised-ganesha-with-fan-shaped-ears-1.webp"
+      ],
+      "imageCrops": [
+        [
+          28,
+          0,
+          22,
+          0
+        ]
+      ],
+      "shortDescription": "A stylised Ganesha has prominent fan-shaped ears and a sweeping trunk.",
+      "description": "Rounded forms and gold-toned highlights define the piece.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B43",
+      "slug": "seated-musician-figurines-display",
+      "name": "Seated Musician Figurines Display",
+      "category": "gifts",
+      "deity": "other",
+      "price": 3450,
+      "samplePrice": true,
+      "material": "Gold-tone metal",
+      "images": [
+        "/products/seated-musician-figurines-display-1.webp"
+      ],
+      "imageCrops": [
+        [
+          12,
+          0,
+          2,
+          0
+        ]
+      ],
+      "shortDescription": "Several seated figures are shown with different musical instruments.",
+      "description": "Ask the gallery about individual designs and set availability.",
+      "tags": [
+        "gifts",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B44",
+      "slug": "seated-deity-beneath-a-loop-arch",
+      "name": "Seated Deity beneath a Loop Arch",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 1950,
+      "samplePrice": true,
+      "material": "Gold-tone metal",
+      "images": [
+        "/products/seated-deity-beneath-a-loop-arch-1.webp"
+      ],
+      "imageCrops": [
+        [
+          29,
+          11,
+          19,
+          9
+        ]
+      ],
+      "shortDescription": "A small seated figure is framed by a loop-shaped arch.",
+      "description": "The tiered base and decorative crest form an upright shelf display.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B45",
+      "slug": "gold-tone-seated-buddha-on-tiered-base",
+      "name": "Gold-Tone Seated Buddha on Tiered Base",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 3150,
+      "samplePrice": true,
+      "material": "Gold-tone metal",
+      "images": [
+        "/products/gold-tone-seated-buddha-on-tiered-base-1.webp"
+      ],
+      "imageCrops": [
+        [
+          34,
+          10,
+          35,
+          12
+        ]
+      ],
+      "shortDescription": "A seated Buddha rests on a wide tiered pedestal.",
+      "description": "The raised base and warm-toned finish give the piece a defined outline.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B46",
+      "slug": "dark-tone-seated-buddha-with-raised-hand",
+      "name": "Dark-Tone Seated Buddha with Raised Hand",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 4600,
+      "samplePrice": true,
+      "material": "Antique-tone metal",
+      "images": [
+        "/products/dark-tone-seated-buddha-with-raised-hand-1.webp"
+      ],
+      "imageCrops": [
+        [
+          29,
+          4,
+          24,
+          4
+        ]
+      ],
+      "shortDescription": "A seated Buddha holds one hand upright.",
+      "description": "Gold-toned highlights accent the face and details against the darker finish.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B47",
+      "slug": "seated-deity-with-beaded-arch",
+      "name": "Seated Deity with Beaded Arch",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 3490,
+      "samplePrice": true,
+      "material": "Antique-tone metal",
+      "images": [
+        "/products/seated-deity-with-beaded-arch-1.webp",
+        "/products/seated-deity-with-beaded-arch-2.webp",
+        "/products/seated-deity-with-beaded-arch-3.webp"
+      ],
+      "imageCrops": [
+        [
+          30,
+          3,
+          25,
+          3
+        ],
+        [
+          32,
+          3,
+          23,
+          3
+        ],
+        [
+          33,
+          2,
+          23,
+          2
+        ]
+      ],
+      "shortDescription": "A seated devotional figure is enclosed by a beaded arch.",
+      "description": "The dark finish sets off raised ornaments along the rim and base.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B48",
+      "slug": "round-arch-deity-with-ornamental-foot",
+      "name": "Round-Arch Deity with Ornamental Foot",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 3150,
+      "samplePrice": true,
+      "material": "Antique-tone metal",
+      "images": [
+        "/products/round-arch-deity-with-ornamental-foot-1.webp"
+      ],
+      "imageCrops": [
+        [
+          33,
+          5,
+          24,
+          3
+        ]
+      ],
+      "shortDescription": "A rounded arch surrounds a small seated deity.",
+      "description": "Decorative feet and relief motifs give the base a distinct profile.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B49",
+      "slug": "antique-tone-ganesha-with-leaf-shaped-arch",
+      "name": "Antique-Tone Ganesha with Leaf-Shaped Arch",
+      "category": "pooja-idols",
+      "deity": "ganesha",
+      "price": 3250,
+      "samplePrice": true,
+      "material": "Antique-tone metal",
+      "images": [
+        "/products/antique-tone-ganesha-with-leaf-shaped-arch-1.webp"
+      ],
+      "imageCrops": [
+        [
+          34,
+          5,
+          23,
+          5
+        ]
+      ],
+      "shortDescription": "A pointed leaf-shaped arch frames seated Ganesha.",
+      "description": "The raised centre is highlighted against the dark recesses.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B50",
+      "slug": "seated-saraswati-with-veena-and-round-arch",
+      "name": "Seated Saraswati with Veena and Round Arch",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 3150,
+      "samplePrice": true,
+      "material": "Antique-tone metal",
+      "images": [
+        "/products/seated-saraswati-with-veena-and-round-arch-1.webp"
+      ],
+      "imageCrops": [
+        [
+          34,
+          4,
+          24,
+          4
+        ]
+      ],
+      "shortDescription": "Saraswati holds a veena beneath a rounded decorative arch.",
+      "description": "A patterned pedestal supports the composition.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B51",
+      "slug": "two-tone-seated-buddha-figurine",
+      "name": "Two-Tone Seated Buddha Figurine",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 2250,
+      "samplePrice": true,
+      "material": "Antique-tone metal",
+      "images": [
+        "/products/two-tone-seated-buddha-figurine-1.webp"
+      ],
+      "imageCrops": [
+        [
+          24,
+          11,
+          26,
+          9
+        ]
+      ],
+      "shortDescription": "A seated Buddha combines a gold-toned face with a darker body.",
+      "description": "The compact base suits a shelf or tabletop display.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B52",
+      "slug": "ornate-flute-playing-krishna-idol",
+      "name": "Ornate Flute-Playing Krishna Idol",
+      "category": "pooja-idols",
+      "deity": "krishna",
+      "price": 5400,
+      "samplePrice": true,
+      "material": "Antique-tone metal",
+      "images": [
+        "/products/ornate-flute-playing-krishna-idol-1.webp",
+        "/products/ornate-flute-playing-krishna-idol-2.webp"
+      ],
+      "imageCrops": [
+        [
+          25,
+          0,
+          18,
+          0
+        ],
+        [
+          20,
+          0,
+          21,
+          0
+        ]
+      ],
+      "shortDescription": "A standing Krishna holds a flute amid curling decorative details.",
+      "description": "The sculpture rests on a low layered base.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B53",
+      "slug": "tall-krishna-display-on-a-dark-pedestal",
+      "name": "Tall Krishna Display on a Dark Pedestal",
+      "category": "pooja-idols",
+      "deity": "krishna",
+      "price": 11500,
+      "samplePrice": true,
+      "material": "Antique-tone metal",
+      "images": [
+        "/products/tall-krishna-display-on-a-dark-pedestal-1.webp"
+      ],
+      "imageCrops": [
+        [
+          6,
+          0,
+          7,
+          0
+        ]
+      ],
+      "shortDescription": "A tall Krishna sculpture is displayed on a dark pedestal with gold-toned detailing.",
+      "description": "The raised ornament gives the piece a layered silhouette.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B54",
+      "slug": "seated-ganesha-on-an-ornate-square-plinth",
+      "name": "Seated Ganesha on an Ornate Square Plinth",
+      "category": "pooja-idols",
+      "deity": "ganesha",
+      "price": 3850,
+      "samplePrice": true,
+      "material": "Gold-tone metal",
+      "images": [
+        "/products/seated-ganesha-on-an-ornate-square-plinth-1.webp"
+      ],
+      "imageCrops": [
+        [
+          12,
+          0,
+          22,
+          0
+        ]
+      ],
+      "shortDescription": "Seated Ganesha is mounted on a square plinth with repeated patterns.",
+      "description": "Raised details define the crown and surrounding ornament.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B55",
+      "slug": "seated-saint-figure-on-dark-plinth",
+      "name": "Seated Saint Figure on Dark Plinth",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 2950,
+      "samplePrice": true,
+      "material": "Gold-tone metal",
+      "images": [
+        "/products/seated-saint-figure-on-dark-plinth-1.webp"
+      ],
+      "imageCrops": [
+        [
+          12,
+          0,
+          19,
+          0
+        ]
+      ],
+      "shortDescription": "A seated saint raises one hand from a dark rectangular plinth.",
+      "description": "The figure has smooth gold-toned surfaces with darker folds.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B56",
+      "slug": "devotional-shrine-miniature-on-a-rectangular-base",
+      "name": "Devotional Shrine Miniature on a Rectangular Base",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 3400,
+      "samplePrice": true,
+      "material": "Gold-tone metal",
+      "images": [
+        "/products/devotional-shrine-miniature-on-a-rectangular-base-1.webp"
+      ],
+      "imageCrops": [
+        [
+          18,
+          0,
+          23,
+          0
+        ]
+      ],
+      "shortDescription": "A small devotional scene sits inside a sculpted rectangular shrine.",
+      "description": "Repeating ornament is visible along the frame and base.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B57",
+      "slug": "standing-devotional-pair-in-display-case",
+      "name": "Standing Devotional Pair in Display Case",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 3950,
+      "samplePrice": true,
+      "material": "Figurines in display case",
+      "images": [
+        "/products/standing-devotional-pair-in-display-case-1.webp",
+        "/products/standing-devotional-pair-in-display-case-2.webp"
+      ],
+      "imageCrops": [
+        [
+          25,
+          0,
+          16,
+          0
+        ],
+        [
+          24,
+          0,
+          16,
+          0
+        ]
+      ],
+      "shortDescription": "Two standing devotional figures are arranged in a dark-edged display case.",
+      "description": "Gold-toned and red accents distinguish the figures.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B58",
+      "slug": "ganesha-on-pink-lotus-in-display-case",
+      "name": "Ganesha on Pink Lotus in Display Case",
+      "category": "pooja-idols",
+      "deity": "ganesha",
+      "price": 3600,
+      "samplePrice": true,
+      "material": "Figurines in display case",
+      "images": [
+        "/products/ganesha-on-pink-lotus-in-display-case-1.webp"
+      ],
+      "imageCrops": [
+        [
+          24,
+          0,
+          19,
+          0
+        ]
+      ],
+      "shortDescription": "Ganesha sits on a bright pink lotus inside a dark-edged display case.",
+      "description": "The gold-toned figure is raised above the case base.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B59",
+      "slug": "seated-devotional-figurine-in-display-case",
+      "name": "Seated Devotional Figurine in Display Case",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 3350,
+      "samplePrice": true,
+      "material": "Figurines in display case",
+      "images": [
+        "/products/seated-devotional-figurine-in-display-case-1.webp"
+      ],
+      "imageCrops": [
+        [
+          23,
+          0,
+          19,
+          0
+        ]
+      ],
+      "shortDescription": "A seated devotional figure in warm tones sits inside a dark-edged display case.",
+      "description": "The tiered support is visible beneath the figure.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B60",
+      "slug": "decorative-bullock-cart-with-wooden-wheels",
+      "name": "Decorative Bullock Cart with Wooden Wheels",
+      "category": "gifts",
+      "deity": "other",
+      "price": 5750,
+      "samplePrice": true,
+      "material": "Mixed-material decorative piece",
+      "images": [
+        "/products/decorative-bullock-cart-with-wooden-wheels-1.webp",
+        "/products/decorative-bullock-cart-with-wooden-wheels-2.webp",
+        "/products/decorative-bullock-cart-with-wooden-wheels-3.webp",
+        "/products/decorative-bullock-cart-with-wooden-wheels-4.webp"
+      ],
+      "imageCrops": [
+        [
+          2,
+          9,
+          5,
+          12
+        ],
+        [
+          2,
+          20,
+          2,
+          0
+        ],
+        [
+          16,
+          0,
+          8,
+          0
+        ],
+        [
+          1,
+          25,
+          2,
+          0
+        ]
+      ],
+      "shortDescription": "A miniature cart with spoked wheels is drawn by a pair of white oxen.",
+      "description": "Alternate angles show the harness and the side of the cart.",
+      "tags": [
+        "gifts",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B61",
+      "slug": "dark-model-car-shadow-box-with-racing-stripes",
+      "name": "Dark Model Car Shadow Box with Racing Stripes",
+      "category": "gifts",
+      "deity": "other",
+      "price": 1890,
+      "samplePrice": true,
+      "material": "Framed model-car display",
+      "images": [
+        "/products/dark-model-car-shadow-box-with-racing-stripes-1.webp"
+      ],
+      "imageCrops": [
+        [
+          24,
+          13,
+          15,
+          0
+        ]
+      ],
+      "shortDescription": "A dark model car sits against a black backdrop with contrasting racing stripes.",
+      "description": "The shadow box is designed as a framed display.",
+      "tags": [
+        "gifts",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B62",
+      "slug": "model-car-shadow-box-on-red",
+      "name": "Model Car Shadow Box on Red",
+      "category": "gifts",
+      "deity": "other",
+      "price": 1890,
+      "samplePrice": true,
+      "material": "Framed model-car display",
+      "images": [
+        "/products/model-car-shadow-box-on-red-1.webp"
+      ],
+      "imageCrops": [
+        [
+          31,
+          10,
+          20,
+          2
+        ]
+      ],
+      "shortDescription": "A model car is mounted on a red graphic background.",
+      "description": "The light-coloured frame contrasts with the red, black and white artwork.",
+      "tags": [
+        "gifts",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B63",
+      "slug": "hot-wheels-track-graphic-shadow-box",
+      "name": "Hot Wheels Track Graphic Shadow Box",
+      "category": "gifts",
+      "deity": "other",
+      "price": 1990,
+      "samplePrice": true,
+      "material": "Framed model-car display",
+      "images": [
+        "/products/hot-wheels-track-graphic-shadow-box-1.webp"
+      ],
+      "imageCrops": [
+        [
+          24,
+          0,
+          20,
+          0
+        ]
+      ],
+      "shortDescription": "Model-car graphics are arranged vertically on a dark background beneath a Hot Wheels motif.",
+      "description": "A black frame surrounds the display.",
+      "tags": [
+        "gifts",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B64",
+      "slug": "black-model-car-with-red-graphic-shadow-box",
+      "name": "Black Model Car with Red Graphic Shadow Box",
+      "category": "gifts",
+      "deity": "other",
+      "price": 1950,
+      "samplePrice": true,
+      "material": "Framed model-car display",
+      "images": [
+        "/products/black-model-car-with-red-graphic-shadow-box-1.webp"
+      ],
+      "imageCrops": [
+        [
+          30,
+          7,
+          18,
+          2
+        ]
+      ],
+      "shortDescription": "A dark model car is mounted over a red and black graphic.",
+      "description": "The raised model and detailed background are displayed together in a frame.",
+      "tags": [
+        "gifts",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B65",
+      "slug": "orange-model-car-on-diagonal-track-shadow-box",
+      "name": "Orange Model Car on Diagonal Track Shadow Box",
+      "category": "gifts",
+      "deity": "other",
+      "price": 1950,
+      "samplePrice": true,
+      "material": "Framed model-car display",
+      "images": [
+        "/products/orange-model-car-on-diagonal-track-shadow-box-1.webp"
+      ],
+      "imageCrops": [
+        [
+          28,
+          4,
+          19,
+          5
+        ]
+      ],
+      "shortDescription": "An orange model car appears over diagonal track markings on a dark ground.",
+      "description": "A contrasting white graphic emphasizes the diagonal layout.",
+      "tags": [
+        "gifts",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B66",
+      "slug": "yellow-model-car-on-ochre-shadow-box",
+      "name": "Yellow Model Car on Ochre Shadow Box",
+      "category": "gifts",
+      "deity": "other",
+      "price": 1850,
+      "samplePrice": true,
+      "material": "Framed model-car display",
+      "images": [
+        "/products/yellow-model-car-on-ochre-shadow-box-1.webp"
+      ],
+      "imageCrops": [
+        [
+          22,
+          1,
+          19,
+          3
+        ]
+      ],
+      "shortDescription": "A yellow model car sits in relief against an ochre terrain-style graphic.",
+      "description": "The simple dark frame sets off the warm background.",
+      "tags": [
+        "gifts",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B67",
+      "slug": "dark-model-car-on-teal-shadow-box",
+      "name": "Dark Model Car on Teal Shadow Box",
+      "category": "gifts",
+      "deity": "other",
+      "price": 1890,
+      "samplePrice": true,
+      "material": "Framed model-car display",
+      "images": [
+        "/products/dark-model-car-on-teal-shadow-box-1.webp"
+      ],
+      "imageCrops": [
+        [
+          17,
+          0,
+          23,
+          0
+        ]
+      ],
+      "shortDescription": "A dark model car is centred on a teal graphic, framed by white linework.",
+      "description": "The display is bordered by a narrow dark frame.",
+      "tags": [
+        "gifts",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B68",
+      "slug": "red-model-car-on-graphic-shadow-box",
+      "name": "Red Model Car on Graphic Shadow Box",
+      "category": "gifts",
+      "deity": "other",
+      "price": 1950,
+      "samplePrice": true,
+      "material": "Framed model-car display",
+      "images": [
+        "/products/red-model-car-on-graphic-shadow-box-1.webp"
+      ],
+      "imageCrops": [
+        [
+          18,
+          0,
+          22,
+          0
+        ]
+      ],
+      "shortDescription": "A red model car stands out against a dark graphic background.",
+      "description": "The surrounding frame contains the compact display.",
+      "tags": [
+        "gifts",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B69",
+      "slug": "seated-saint-portrait-with-ochre-halo",
+      "name": "Seated Saint Portrait with Ochre Halo",
+      "category": "devotional-frames",
+      "deity": "other",
+      "price": 3100,
+      "samplePrice": true,
+      "material": "Framed artwork",
+      "images": [
+        "/products/seated-saint-portrait-with-ochre-halo-1.webp"
+      ],
+      "imageCrops": [
+        [
+          15,
+          0,
+          19,
+          0
+        ]
+      ],
+      "shortDescription": "A seated saint is depicted with a soft ochre halo.",
+      "description": "Cream, brown and muted red tones give the portrait a restrained colour palette.",
+      "tags": [
+        "devotional frames",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B70",
+      "slug": "blue-deity-group-under-a-silver-tone-arch",
+      "name": "Blue Deity Group under a Silver-Tone Arch",
+      "category": "devotional-frames",
+      "deity": "other",
+      "price": 6800,
+      "samplePrice": true,
+      "material": "Framed artwork",
+      "images": [
+        "/products/blue-deity-group-under-a-silver-tone-arch-1.webp"
+      ],
+      "imageCrops": [
+        [
+          15,
+          0,
+          11,
+          0
+        ]
+      ],
+      "shortDescription": "A blue central figure appears with companions beneath a silver-toned arch.",
+      "description": "Red and green accents brighten the foreground.",
+      "tags": [
+        "devotional frames",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B71",
+      "slug": "embossed-gold-tone-pooja-pot",
+      "name": "Embossed Gold-Tone Pooja Pot",
+      "category": "pooja-essentials",
+      "deity": "other",
+      "price": 1890,
+      "samplePrice": true,
+      "material": "Gold-tone metal",
+      "images": [
+        "/products/embossed-gold-tone-pooja-pot-1.webp"
+      ],
+      "imageCrops": [
+        [
+          18,
+          0,
+          23,
+          0
+        ]
+      ],
+      "shortDescription": "A rounded gold-toned vessel has an open, flared rim.",
+      "description": "Embossed motifs decorate the rounded body.",
+      "tags": [
+        "pooja essentials",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B72",
+      "slug": "many-hooded-serpent-devotional-idol",
+      "name": "Many-Hooded Serpent Devotional Idol",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 3850,
+      "samplePrice": true,
+      "material": "Antique-tone metal",
+      "images": [
+        "/products/many-hooded-serpent-devotional-idol-1.webp"
+      ],
+      "imageCrops": [
+        [
+          25,
+          0,
+          19,
+          0
+        ]
+      ],
+      "shortDescription": "A series of serpent hoods fans out above a central devotional figure.",
+      "description": "A patterned circular base anchors the dark-toned sculpture.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B73",
+      "slug": "long-gold-tone-footed-decorative-tray",
+      "name": "Long Gold-Tone Footed Decorative Tray",
+      "category": "pooja-essentials",
+      "deity": "other",
+      "price": 2850,
+      "samplePrice": true,
+      "material": "Gold-tone metal",
+      "images": [
+        "/products/long-gold-tone-footed-decorative-tray-1.webp",
+        "/products/long-gold-tone-footed-decorative-tray-2.webp"
+      ],
+      "imageCrops": [
+        [
+          31,
+          0,
+          30,
+          0
+        ],
+        [
+          32,
+          0,
+          30,
+          0
+        ]
+      ],
+      "shortDescription": "A long footed tray has raised patterns along the rim and sides.",
+      "description": "The low feet lift it for a centrepiece or decorative display.",
+      "tags": [
+        "pooja essentials",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B74",
+      "slug": "hanging-bell-cluster-with-decorative-bracket",
+      "name": "Hanging Bell Cluster with Decorative Bracket",
+      "category": "pooja-essentials",
+      "deity": "other",
+      "price": 2450,
+      "samplePrice": true,
+      "material": "Metal",
+      "images": [
+        "/products/hanging-bell-cluster-with-decorative-bracket-1.webp"
+      ],
+      "imageCrops": [
+        [
+          19,
+          5,
+          15,
+          5
+        ]
+      ],
+      "shortDescription": "A group of small bells hangs beneath a decorative upper bracket.",
+      "description": "The piece is shown suspended in the showroom.",
+      "tags": [
+        "pooja essentials",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B75",
+      "slug": "gold-tone-conch-with-raised-devotional-motifs",
+      "name": "Gold-Tone Conch with Raised Devotional Motifs",
+      "category": "pooja-essentials",
+      "deity": "other",
+      "price": 1890,
+      "samplePrice": true,
+      "material": "Gold-tone metal",
+      "images": [
+        "/products/gold-tone-conch-with-raised-devotional-motifs-1.webp"
+      ],
+      "imageCrops": [
+        [
+          17,
+          0,
+          6,
+          0
+        ]
+      ],
+      "shortDescription": "A gold-toned conch form has raised devotional motifs across its body.",
+      "description": "A pointed tip and banded sides give the piece its distinct profile.",
+      "tags": [
+        "pooja essentials",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B76",
+      "slug": "small-gold-tone-devotional-figurine",
+      "name": "Small Gold-Tone Devotional Figurine",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 990,
+      "samplePrice": true,
+      "material": "Gold-tone metal",
+      "images": [
+        "/products/small-gold-tone-devotional-figurine-1.webp"
+      ],
+      "imageCrops": [
+        [
+          20,
+          13,
+          26,
+          11
+        ]
+      ],
+      "shortDescription": "A small devotional figure has a bright gold-toned finish.",
+      "description": "The close view shows raised patterns around the figure and its base.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B77",
+      "slug": "clear-seated-buddha-figurine",
+      "name": "Clear Seated Buddha Figurine",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 1750,
+      "samplePrice": true,
+      "material": "Clear decorative figurine",
+      "images": [
+        "/products/clear-seated-buddha-figurine-1.webp",
+        "/products/clear-seated-buddha-figurine-2.webp"
+      ],
+      "imageCrops": [
+        [
+          27,
+          7,
+          20,
+          7
+        ],
+        [
+          30,
+          0,
+          26,
+          0
+        ]
+      ],
+      "shortDescription": "A clear seated Buddha figure rests on a faceted base.",
+      "description": "The translucent form catches the surrounding light.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B78",
+      "slug": "tall-gold-tone-standing-diya",
+      "name": "Tall Gold-Tone Standing Diya",
+      "category": "pooja-essentials",
+      "deity": "other",
+      "price": 3250,
+      "samplePrice": true,
+      "material": "Gold-tone metal",
+      "images": [
+        "/products/tall-gold-tone-standing-diya-1.webp"
+      ],
+      "imageCrops": [
+        [
+          28,
+          0,
+          10,
+          0
+        ]
+      ],
+      "shortDescription": "A tall standing lamp has a shallow bowl above a decorative stem.",
+      "description": "Its broad foot supports the upright diya.",
+      "tags": [
+        "pooja essentials",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B79",
+      "slug": "standing-lady-with-lamp-on-stepped-base",
+      "name": "Standing Lady with Lamp on Stepped Base",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 6500,
+      "samplePrice": true,
+      "material": "Gold-tone metal",
+      "images": [
+        "/products/standing-lady-with-lamp-on-stepped-base-1.webp",
+        "/products/standing-lady-with-lamp-on-stepped-base-2.webp"
+      ],
+      "imageCrops": [
+        [
+          18,
+          4,
+          8,
+          4
+        ],
+        [
+          13,
+          0,
+          7,
+          0
+        ]
+      ],
+      "shortDescription": "A standing lady holds a lamp at chest height.",
+      "description": "The slender figure has gold-toned ornament and a tiered pedestal.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B80",
+      "slug": "krishna-figure-with-layered-ornament",
+      "name": "Krishna Figure with Layered Ornament",
+      "category": "pooja-idols",
+      "deity": "krishna",
+      "price": 7950,
+      "samplePrice": true,
+      "material": "Gold-tone metal",
+      "images": [
+        "/products/krishna-figure-with-layered-ornament-1.webp"
+      ],
+      "imageCrops": [
+        [
+          12,
+          0,
+          9,
+          0
+        ]
+      ],
+      "shortDescription": "A standing Krishna figure is surrounded by elaborate sculpted ornament.",
+      "description": "Gold-toned detailing picks out the crown and drapery.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B81",
+      "slug": "seated-devotional-figurine-on-floral-swing",
+      "name": "Seated Devotional Figurine on Floral Swing",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 3750,
+      "samplePrice": true,
+      "material": "Gold-tone metal",
+      "images": [
+        "/products/seated-devotional-figurine-on-floral-swing-1.webp"
+      ],
+      "imageCrops": [
+        [
+          21,
+          0,
+          12,
+          0
+        ]
+      ],
+      "shortDescription": "A seated figure hangs beneath a broad floral crest.",
+      "description": "Decorated pillars stand either side of the swing on a flat base.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B82",
+      "slug": "open-floral-temple-arch-display",
+      "name": "Open Floral Temple Arch Display",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 3850,
+      "samplePrice": true,
+      "material": "Gold-tone metal",
+      "images": [
+        "/products/open-floral-temple-arch-display-1.webp"
+      ],
+      "imageCrops": [
+        [
+          20,
+          0,
+          12,
+          0
+        ]
+      ],
+      "shortDescription": "An open floral arch stands on a broad stepped base.",
+      "description": "Its repeating relief can frame a small figurine or devotional display.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B83",
+      "slug": "antique-tone-deity-with-round-crown-detail",
+      "name": "Antique-Tone Deity with Round Crown Detail",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 4950,
+      "samplePrice": true,
+      "material": "Antique-tone metal",
+      "images": [
+        "/products/antique-tone-deity-with-round-crown-detail-1.webp"
+      ],
+      "imageCrops": [
+        [
+          23,
+          0,
+          0,
+          0
+        ]
+      ],
+      "shortDescription": "A richly detailed devotional figure has a round ornamental crown.",
+      "description": "Dense relief patterns surround the central figure.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B84",
+      "slug": "ganesha-display-with-curved-side-supports",
+      "name": "Ganesha Display with Curved Side Supports",
+      "category": "pooja-idols",
+      "deity": "ganesha",
+      "price": 3650,
+      "samplePrice": true,
+      "material": "Gold-tone metal",
+      "images": [
+        "/products/ganesha-display-with-curved-side-supports-1.webp"
+      ],
+      "imageCrops": [
+        [
+          19,
+          0,
+          10,
+          0
+        ]
+      ],
+      "shortDescription": "Ganesha sits between two tall curved supports on a broad platform.",
+      "description": "The open sides make the central figure visible.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B85",
+      "slug": "small-sculpted-deity-relief",
+      "name": "Small Sculpted Deity Relief",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 1250,
+      "samplePrice": true,
+      "material": "Antique-tone metal",
+      "images": [
+        "/products/small-sculpted-deity-relief-1.webp"
+      ],
+      "imageCrops": [
+        [
+          16,
+          0,
+          15,
+          0
+        ]
+      ],
+      "shortDescription": "A compact devotional relief is shown close up in hand.",
+      "description": "The dark finish highlights the raised figure and border.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B86",
+      "slug": "radha-krishna-on-shared-antique-pedestal",
+      "name": "Radha Krishna on Shared Antique Pedestal",
+      "category": "pooja-idols",
+      "deity": "krishna",
+      "price": 4650,
+      "samplePrice": true,
+      "material": "Antique-tone metal",
+      "images": [
+        "/products/radha-krishna-on-shared-antique-pedestal-1.webp"
+      ],
+      "imageCrops": [
+        [
+          18,
+          1,
+          11,
+          1
+        ]
+      ],
+      "shortDescription": "Radha and Krishna stand together on a decorated pedestal.",
+      "description": "A darker antique finish brings out jewellery and drapery details.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-B87",
+      "slug": "seated-ganesha-with-dark-crown",
+      "name": "Seated Ganesha with Dark Crown",
+      "category": "pooja-idols",
+      "deity": "ganesha",
+      "price": 3900,
+      "samplePrice": true,
+      "material": "Antique-tone metal",
+      "images": [
+        "/products/seated-ganesha-with-dark-crown-1.webp"
+      ],
+      "imageCrops": [
+        [
+          27,
+          0,
+          0,
+          0
+        ]
+      ],
+      "shortDescription": "A seated Ganesha combines warm metallic highlights with a dark crown and pedestal.",
+      "description": "Raised details are visible around the arms and ornaments.",
+      "tags": [
+        "pooja idols",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-01",
+      "slug": "hanuman-floral-relief-plaque",
+      "name": "Hanuman Floral Relief Plaque",
+      "category": "pooja-idols",
+      "deity": "other",
+      "price": 2490,
+      "samplePrice": true,
+      "material": "Antique-tone metal",
+      "images": [
+        "/products/hanuman-floral-relief-plaque-1.jpg"
+      ],
+      "imageCrop": [
+        20,
+        0,
+        13,
+        0
+      ],
+      "shortDescription": "Hanuman relief surrounded by openwork flowers and an ornate crest.",
+      "description": "The raised figure has a polished finish against a darker patterned field. The circular border features repeating flowers and a sculpted crest.",
+      "tags": [
+        "hanuman",
+        "relief plaque",
+        "devotional decor",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-02",
+      "slug": "ornate-devotional-shankh",
+      "name": "Ornate Devotional Shankh",
+      "category": "pooja-essentials",
+      "deity": "other",
+      "price": 1890,
+      "samplePrice": true,
+      "material": "Antique-gold-tone metal",
+      "images": [
+        "/products/ornate-devotional-shankh-1.jpg"
+      ],
+      "imageCrop": [
+        27,
+        31,
+        22,
+        10
+      ],
+      "shortDescription": "Conch-shaped display piece with raised devotional figures and scrollwork.",
+      "description": "The sculpted motifs wrap around the rounded body and taper toward the tip. Ask the gallery about its intended use before using it as a blowing conch.",
+      "tags": [
+        "shankh",
+        "conch",
+        "pooja",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-03",
+      "slug": "antique-tone-krishna-cow-idol",
+      "name": "Antique-Tone Krishna with Cow Idol",
+      "category": "pooja-idols",
+      "deity": "krishna",
+      "price": 6900,
+      "samplePrice": true,
+      "material": "Antique-tone metal",
+      "images": [
+        "/products/antique-tone-krishna-cow-idol-1.jpg"
+      ],
+      "imageCrop": [
+        13,
+        18,
+        8,
+        4
+      ],
+      "shortDescription": "Krishna plays the flute beside a cow on a sculpted pedestal.",
+      "description": "A dark antique finish brings out the crown, patterned garments and relief details along the base.",
+      "tags": [
+        "krishna",
+        "cow",
+        "flute",
+        "pooja idol",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-04",
+      "slug": "antique-tone-ganesha-arch-idol",
+      "name": "Antique-Tone Ganesha with Ornate Arch",
+      "category": "pooja-idols",
+      "deity": "ganesha",
+      "price": 4950,
+      "samplePrice": true,
+      "material": "Antique-tone metal",
+      "images": [
+        "/products/antique-tone-ganesha-arch-idol-1.jpg"
+      ],
+      "imageCrop": [
+        19,
+        0,
+        17,
+        0
+      ],
+      "shortDescription": "Seated Ganesha framed by an ornate sculpted arch.",
+      "description": "The arch, crown and layered pedestal carry closely spaced relief patterns, with polished highlights against the darker finish.",
+      "tags": [
+        "ganesha",
+        "arch idol",
+        "pooja",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-05",
+      "slug": "gold-tone-standing-venkateswara-idol",
+      "name": "Gold-Tone Standing Venkateswara Idol",
+      "category": "pooja-idols",
+      "deity": "venkateswara",
+      "price": 14900,
+      "samplePrice": true,
+      "material": "Gold-tone metal",
+      "images": [
+        "/products/gold-tone-standing-venkateswara-idol-1.jpg"
+      ],
+      "imageCrop": [
+        26,
+        27,
+        13,
+        16
+      ],
+      "shortDescription": "Standing Venkateswara with a tall crown, conch and discus.",
+      "description": "The figure stands on a round pedestal and features layered jewellery and hanging ornaments along both sides.",
+      "tags": [
+        "venkateswara",
+        "balaji",
+        "standing idol",
+        "pooja",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-06",
+      "slug": "illuminated-temple-deity-frame",
+      "name": "Illuminated Temple Deity Frame",
+      "category": "devotional-frames",
+      "deity": "other",
+      "price": 3950,
+      "samplePrice": true,
+      "material": "Illuminated framed artwork",
+      "images": [
+        "/products/illuminated-temple-deity-frame-1.jpg"
+      ],
+      "imageCrop": [
+        23,
+        2,
+        19,
+        0
+      ],
+      "shortDescription": "A glowing temple arch surrounds a garlanded deity and rows of lamps.",
+      "description": "The dark background sets off the gold, orange and red details. Ask the gallery to confirm the deity, frame size and lighting specifications.",
+      "tags": [
+        "lighting photo",
+        "temple frame",
+        "wall art",
+        "pooja",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-07",
+      "slug": "illuminated-venkateswara-lotus-frame",
+      "name": "Illuminated Venkateswara Lotus Frame",
+      "category": "devotional-frames",
+      "deity": "venkateswara",
+      "price": 3950,
+      "samplePrice": true,
+      "material": "Illuminated framed artwork",
+      "images": [
+        "/products/illuminated-venkateswara-lotus-frame-1.jpg"
+      ],
+      "imageCrop": [
+        22,
+        0,
+        18,
+        0
+      ],
+      "shortDescription": "Venkateswara beneath a gilded arch with a pink lotus at the base.",
+      "description": "A dark background brings out the gold-toned arch and jewellery of the central figure. Enquire about the frame size and lighting specifications.",
+      "tags": [
+        "venkateswara",
+        "balaji",
+        "lighting photo",
+        "pooja",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-08",
+      "slug": "illuminated-shiva-parivar-frame",
+      "name": "Illuminated Shiva Parivar Frame",
+      "category": "devotional-frames",
+      "deity": "shiva",
+      "price": 4250,
+      "samplePrice": true,
+      "material": "Illuminated framed artwork",
+      "images": [
+        "/products/illuminated-shiva-parivar-frame-1.jpg"
+      ],
+      "imageCrop": [
+        29,
+        0,
+        8,
+        0
+      ],
+      "shortDescription": "A warm-lit Shiva Parivar scene with Nandi in the foreground.",
+      "description": "The family is depicted together in a richly detailed setting, with warm golden tones and a dark frame. Enquire about the frame size and lighting specifications.",
+      "tags": [
+        "shiva",
+        "parvati",
+        "ganesha",
+        "lighting photo",
+        "pooja",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-09",
+      "slug": "illuminated-raghavendra-swamy-frame",
+      "name": "Illuminated Raghavendra Swamy Frame",
+      "category": "devotional-frames",
+      "deity": "other",
+      "price": 4250,
+      "samplePrice": true,
+      "material": "Illuminated framed artwork",
+      "images": [
+        "/products/illuminated-raghavendra-swamy-frame-1.jpg"
+      ],
+      "imageCrop": [
+        26,
+        0,
+        10,
+        0
+      ],
+      "shortDescription": "Sri Raghavendra Swamy with hanging lamps and a Kannada inscription.",
+      "description": "The seated saint is depicted in saffron robes against a dark background, surrounded by golden devotional motifs. Enquire about the frame size and lighting specifications.",
+      "tags": [
+        "raghavendra swamy",
+        "kannada",
+        "lighting photo",
+        "pooja",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-10",
+      "slug": "ochre-vishnu-temple-arch-frame",
+      "name": "Vishnu Temple Arch Artwork in Ochre",
+      "category": "devotional-frames",
+      "deity": "other",
+      "price": 3250,
+      "samplePrice": true,
+      "material": "Framed artwork",
+      "images": [
+        "/products/ochre-vishnu-temple-arch-frame-1.jpg"
+      ],
+      "imageCrop": [
+        16,
+        0,
+        16,
+        0
+      ],
+      "shortDescription": "A standing Vishnu figure beneath a detailed arch on an ochre background.",
+      "description": "Fine linework defines the ornate arch, jewellery and colourful garland. The warm ochre field is bordered by a dark frame.",
+      "tags": [
+        "vishnu",
+        "temple arch",
+        "framed art",
+        "pooja",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-11",
+      "slug": "shiva-parivar-family-illustration-frame",
+      "name": "Shiva Parivar Family Illustration",
+      "category": "devotional-frames",
+      "deity": "shiva",
+      "price": 2850,
+      "samplePrice": true,
+      "material": "Framed illustration",
+      "images": [
+        "/products/shiva-parivar-family-illustration-frame-1.jpg"
+      ],
+      "imageCrop": [
+        10,
+        0,
+        16,
+        0
+      ],
+      "shortDescription": "A colourful portrait of Shiva, Parvati, Ganesha and Kartikeya.",
+      "description": "The family is grouped closely against a light backdrop, with the blue peacock adding colour at the bottom of the composition.",
+      "tags": [
+        "shiva",
+        "parvati",
+        "ganesha",
+        "murugan",
+        "framed art",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-12",
+      "slug": "lotus-petal-pooja-bowl",
+      "name": "Lotus-Petal Pooja Bowl",
+      "category": "pooja-essentials",
+      "deity": "other",
+      "price": 2390,
+      "samplePrice": true,
+      "material": "Metal with polished finish",
+      "images": [
+        "/products/lotus-petal-pooja-bowl-1.jpg"
+      ],
+      "imageCrop": [
+        37,
+        18,
+        31,
+        7
+      ],
+      "shortDescription": "A footed bowl with raised motifs on its lotus-shaped petals.",
+      "description": "The scalloped rim is formed by overlapping petals with floral and devotional reliefs. Small sculpted feet lift the bowl above the surface.",
+      "tags": [
+        "lotus bowl",
+        "pooja bowl",
+        "footed vessel",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-13",
+      "slug": "balaji-ring-handle-pooja-vessel",
+      "name": "Balaji Pooja Vessel with Ring Handles",
+      "category": "pooja-essentials",
+      "deity": "venkateswara",
+      "price": 2190,
+      "samplePrice": true,
+      "material": "Antique-tone metal",
+      "images": [
+        "/products/balaji-ring-handle-pooja-vessel-1.jpg"
+      ],
+      "imageCrop": [
+        41,
+        25,
+        36,
+        10
+      ],
+      "shortDescription": "A flared vessel with a raised Balaji motif and two ring handles.",
+      "description": "The vessel pairs a textured surface with a patterned rim. The central Balaji relief is accented in a darker tone.",
+      "tags": [
+        "balaji",
+        "venkateswara",
+        "pooja vessel",
+        "ring handles",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-14",
+      "slug": "ganesha-arch-miniature-display",
+      "name": "Ganesha Arch with Miniature Figures",
+      "category": "pooja-idols",
+      "deity": "ganesha",
+      "price": 4490,
+      "samplePrice": true,
+      "material": "Painted figures with display stand",
+      "images": [
+        "/products/ganesha-arch-miniature-display-1.jpg"
+      ],
+      "imageCrop": [
+        18,
+        8,
+        30,
+        0
+      ],
+      "shortDescription": "A central Ganesha figure surrounded by miniatures on a dark arch.",
+      "description": "Small platforms follow the scalloped arch around the larger figure, with a broad base supporting the display.",
+      "tags": [
+        "ganesha",
+        "arch display",
+        "miniature figures",
+        "pooja",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "AG-261120-15",
+      "slug": "painted-musical-ganesha-figures",
+      "name": "Painted Musical Ganesha Figures",
+      "category": "pooja-idols",
+      "deity": "ganesha",
+      "price": 2790,
+      "samplePrice": true,
+      "material": "Painted figurines",
+      "images": [
+        "/products/painted-musical-ganesha-figures-1.jpg"
+      ],
+      "imageCrop": [
+        33,
+        17,
+        9,
+        14
+      ],
+      "shortDescription": "Four colourful Ganesha figures in different poses, shown together.",
+      "description": "Each figure stands on its own pedestal and has gold-toned crown details and red and green accents. Ask the gallery which figures are available together.",
+      "tags": [
+        "ganesha",
+        "music",
+        "figurines",
+        "devotional gift",
+        "new arrival"
+      ],
+      "inStock": true,
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "S01",
+      "slug": "silver-lakshmi-idol",
+      "name": "Silver Lakshmi Idol on Lotus – 92.5 Hallmarked",
+      "category": "silver",
+      "deity": "lakshmi",
+      "price": 12900,
+      "mrp": 14500,
+      "material": "92.5 Sterling Silver",
+      "sizes": [
+        {
+          "label": "4 inch",
+          "price": 9900
+        },
+        {
+          "label": "6 inch",
+          "price": 12900
+        },
+        {
+          "label": "9 inch",
+          "price": 18900
+        }
+      ],
+      "dimensions": "3 × 3 × 6 inch (for the 6 inch size)",
+      "weight": "420 g (for the 6 inch size)",
+      "images": [
+        "/products/silver-lakshmi-idol-1.jpg"
+      ],
+      "shortDescription": "Goddess Lakshmi seated on a full-bloom lotus, hand-crafted in hallmarked 92.5 silver with a warm antique polish.",
+      "description": "Bring home prosperity with our signature Silver Lakshmi Idol, hand-chiselled by Kovil street silversmiths and finished with BIS 92.5 hallmark. Goddess Lakshmi sits gracefully on a full-bloom lotus with the traditional coin shower and elephants on either side. Crafted with a warm antique polish to glow under your pooja mandap's diya light. A popular gift for Griha Pravesh, Akshaya Tritiya and weddings.",
+      "tags": [
+        "lakshmi",
+        "silver idol",
+        "hallmarked",
+        "pooja room",
+        "griha pravesh gift"
+      ],
+      "featured": true,
+      "bestSeller": true,
+      "inStock": true,
+      "createdAt": "2026-09-14"
+    },
+    {
+      "id": "S03",
+      "slug": "silver-balaji-idol",
+      "name": "Silver Venkateswara (Balaji) Idol",
+      "category": "silver",
+      "deity": "venkateswara",
+      "price": 15900,
+      "mrp": 18000,
+      "material": "92.5 Sterling Silver",
+      "sizes": [
+        {
+          "label": "5 inch",
+          "price": 15900
+        },
+        {
+          "label": "8 inch",
+          "price": 26000
+        }
+      ],
+      "dimensions": "3 × 2.5 × 5 inch (for the 5 inch size)",
+      "weight": "480 g (for the 5 inch size)",
+      "images": [
+        "/products/silver-balaji-idol-1.jpg"
+      ],
+      "shortDescription": "Lord Venkateswara of Tirumala in hallmarked silver, hand-detailed with sceptre, kirita and namam.",
+      "description": "Our most-loved silver piece: Lord Venkateswara of Tirumala captured in hallmarked 92.5 silver, with the namam, kirita crown and sceptre hand-detailed by our silversmiths. Devotees booking the 8-inch size often place a family name plate alongside at our Kolar store. A Virupaksha-karisemayya tradition of devotion, made to last generations.",
+      "tags": [
+        "balaji",
+        "venkateswara",
+        "tirupati",
+        "silver idol"
+      ],
+      "featured": true,
+      "inStock": true,
+      "createdAt": "2026-09-01"
+    },
+    {
+      "id": "S04",
+      "slug": "silver-ganesha-frame",
+      "name": "Silver Ganesha Photo Frame",
+      "category": "silver",
+      "deity": "ganesha",
+      "price": 6900,
+      "mrp": 7500,
+      "material": "92.5 Sterling Silver on Wood",
+      "sizes": [
+        {
+          "label": "5 × 6 inch",
+          "price": 6900
+        },
+        {
+          "label": "8 × 10 inch",
+          "price": 11500
+        }
+      ],
+      "dimensions": "5 × 0.8 × 6 inch (for the 5×6 size)",
+      "weight": "260 g (for the 5×6 size)",
+      "images": [
+        "/products/silver-ganesha-frame-1.jpg",
+        "/products/silver-ganesha-frame-2.jpg"
+      ],
+      "shortDescription": "A repoussé silver sheet of Lord Ganesha mounted on seasoned teak, ready to hang or rest on a mantel.",
+      "description": "Lord Ganesha embossed onto a sheet of 92.5 silver using the traditional repoussé technique and mounted on seasoned frame wood. Perfect for office desks, entrances and wedding gifting. Each frame ships with a protective velvet pouch.",
+      "tags": [
+        "ganesha",
+        "silver frame",
+        "wall hanging",
+        "return gift"
+      ],
+      "featured": true,
+      "inStock": true,
+      "createdAt": "2026-07-21"
+    },
+    {
+      "id": "B01",
+      "slug": "brass-radha-krishna-pair",
+      "name": "Brass Radha-Krishna Idol Pair",
+      "category": "brass",
+      "deity": "krishna",
+      "price": 4200,
+      "mrp": 4800,
+      "material": "Solid Brass",
+      "sizes": [
+        {
+          "label": "9 inch",
+          "price": 4200
+        },
+        {
+          "label": "12 inch",
+          "price": 6900
+        }
+      ],
+      "dimensions": "4 × 3 × 9 inch per idol (9 inch size)",
+      "weight": "1250 g per pair (9 inch size)",
+      "images": [
+        "/products/brass-radha-krishna-pair-1.jpg",
+        "/products/brass-radha-krishna-pair-2.jpg",
+        "/products/brass-radha-krishna-pair-3.jpg",
+        "/products/brass-radha-krishna-pair-4.jpg",
+        "/products/brass-radha-krishna-pair-5.jpg",
+        "/products/brass-radha-krishna-pair-6.jpg"
+      ],
+      "shortDescription": "A matching pair of Radha and Krishna in warm multi-finish brass, hand-cast in the Mysuru style.",
+      "description": "A matching pair of Radha and Krishna in warm, hand-cast brass with a two-tone antique and golden finish. The flick of stone-set detail on the flute, bangles and deri dupatta is done by hand. Ships as a twin-pack with a shared velvet cushion box — a beloved gift on Janmashtami and for newly married couples.",
+      "tags": [
+        "radha krishna",
+        "brass pair",
+        "janmashtami",
+        "wedding gift"
+      ],
+      "featured": true,
+      "bestSeller": true,
+      "inStock": true,
+      "createdAt": "2026-10-05"
+    },
+    {
+      "id": "B02",
+      "slug": "brass-kuthu-vilakku",
+      "name": "Brass Kuthu Vilakku (Kerala Bell Lamp)",
+      "category": "brass",
+      "price": 2600,
+      "mrp": 3000,
+      "material": "Solid Brass",
+      "sizes": [
+        {
+          "label": "14 inch",
+          "price": 2600
+        },
+        {
+          "label": "20 inch",
+          "price": 4100
+        }
+      ],
+      "dimensions": "6 × 6 × 14 inch (14 inch size)",
+      "weight": "1450 g (14 inch size)",
+      "images": [
+        "/products/brass-kuthu-vilakku-1.jpg"
+      ],
+      "shortDescription": "The classic Kerala-style kuthu vilakku with seven wick fountains, hand-cast in solid brass.",
+      "description": "Our traditional brass kuthu vilakku follows the Kerala bell-lamp profile with seven fountain and leaf-detail wick fixes. Solid brass throughout — no plating, no fillers. Capacity for an entire evening's arathi on a single oil fill. Handed to us by a three-generation Palakkad lamp finisher.",
+      "tags": [
+        "kuthu vilakku",
+        "lamp",
+        "deepam",
+        "kerala",
+        "brass"
+      ],
+      "featured": true,
+      "inStock": true,
+      "createdAt": "2026-08-25"
+    },
+    {
+      "id": "B03",
+      "slug": "brass-kalash-pot",
+      "name": "Brass Kalash Pooja Pot with Lid",
+      "category": "brass",
+      "price": 850,
+      "mrp": 990,
+      "material": "Solid Brass",
+      "dimensions": "4.5 × 4.5 × 5 inch",
+      "weight": "620 g",
+      "images": [
+        "/products/brass-kalash-pot-1.jpg",
+        "/products/brass-kalash-pot-2.jpg",
+        "/products/brass-kalash-pot-3.jpg",
+        "/products/brass-kalash-pot-4.jpg",
+        "/products/brass-kalash-pot-5.jpg"
+      ],
+      "shortDescription": "Traditional brass kalash pot with a domed lid and mango-leaf slots for sankalpam and Griha Pravesh.",
+      "description": "A water-tight solid brass kalash with domed lid, mango-leaf slots and a smooth naga rim for sankalpam, Griha Pravesh and festival sankalpas. The wide base prevents tipsy metres while the neck accepts a full coconut with a classic layered leaf crown.",
+      "tags": [
+        "kalash",
+        "sankalpam",
+        "griha pravesh",
+        "brass",
+        "pooja"
+      ],
+      "inStock": true,
+      "createdAt": "2026-07-02"
+    },
+    {
+      "id": "B04",
+      "slug": "brass-ganesha-idol",
+      "name": "Brass Ganesha Idol",
+      "category": "brass",
+      "deity": "ganesha",
+      "price": 1200,
+      "mrp": 1400,
+      "material": "Solid Brass",
+      "sizes": [
+        {
+          "label": "4 inch",
+          "price": 1200
+        },
+        {
+          "label": "6 inch",
+          "price": 2100
+        }
+      ],
+      "dimensions": "3 × 2.5 × 4 inch (4 inch size)",
+      "weight": "540 g (4 inch size)",
+      "images": [
+        "/products/brass-ganesha-idol-1.jpg",
+        "/products/brass-ganesha-idol-2.jpg",
+        "/products/brass-ganesha-idol-3.jpg",
+        "/products/brass-ganesha-idol-4.jpg"
+      ],
+      "shortDescription": "Lord Ganesha in solid brass with a sitting pose, broken tusk and lotus pedestal, in an antique-two-tone finish.",
+      "description": "A sturdy solid brass Ganesha in the classic sitting pose His mundamudra and lotus pedestal impeccn other. The two-tone antique and gold finish gives depth to the small aps imprints of the folds of the cloth. Great for home and office pooja, and for Vinayaka Chaturthi at-entry gifting.",
+      "tags": [
+        "ganesha",
+        "brass idol",
+        "vinayaka chaturthi",
+        "desk"
+      ],
+      "bestSeller": true,
+      "inStock": true,
+      "createdAt": "2026-10-01"
+    },
+    {
+      "id": "T01",
+      "slug": "venkateswara-thanjavur-gold-foil",
+      "name": "Venkateswara Thanjavur Painting – 22 kt Gold Foil",
+      "category": "thanjavur-painting",
+      "deity": "venkateswara",
+      "price": 18500,
+      "mrp": 21000,
+      "material": "22 kt Gold Foil on Wood Panel",
+      "sizes": [
+        {
+          "label": "12 × 9 inch",
+          "price": 18500
+        },
+        {
+          "label": "15 × 11 inch",
+          "price": 27500
+        },
+        {
+          "label": "19 × 14 inch",
+          "price": 38500
+        }
+      ],
+      "dimensions": "12 × 9 inch artwork (plus 1.5 inch teak frame on every side)",
+      "weight": "1.9 kg (12 × 9 size)",
+      "images": [
+        "/products/venkateswara-thanjavur-gold-foil-1.jpg"
+      ],
+      "shortDescription": "Iconic Tirupati Balaji rendered in 22 kt gold foil with cut-glass inlay on a gesso-painted wood panel, teak framed.",
+      "description": "Our flagship Thanjavur piece: Lord Venkateswara of Tirumala rendered in 22 kt gold foil over a gesso base, featuring cut-glass inlay in the crown, prabhavali and carved teak frame. Each panel is made over four-six weeks in the Thanjavur tradition by a single artist. Ships babu-cushioned and ready to hang.",
+      "tags": [
+        "thanjavur",
+        "tanjore painting",
+        "balaji",
+        "venkateswara",
+        "gold foil",
+        "wall art"
+      ],
+      "featured": true,
+      "bestSeller": true,
+      "inStock": true,
+      "createdAt": "2026-10-08"
+    },
+    {
+      "id": "K01",
+      "slug": "krishna-kerala-mural",
+      "name": "Krishna with Flute – Kerala Mural Painting",
+      "category": "kerala-mural",
+      "deity": "krishna",
+      "price": 5600,
+      "mrp": 6400,
+      "material": "Natural Pigments on Canvas",
+      "sizes": [
+        {
+          "label": "10 × 14 inch",
+          "price": 5600
+        },
+        {
+          "label": "16 × 20 inch",
+          "price": 9800
+        }
+      ],
+      "dimensions": "10 × 14 inch artwork (framable)",
+      "weight": "180 g (10×14 size)",
+      "images": [
+        "/products/krishna-kerala-mural-1.jpg"
+      ],
+      "shortDescription": "Flute-posing Krishna in the panchavarna greens and yellows of the classical Kerala mural tradition.",
+      "description": "Krishna playing the flute, rendered in the strict panchavarna palette (green, yellow-gold, red, brown, black) of classical Kerala mural art with natural pigment on primed canvas. Ships rolled in a tube or framed — your choice at checkout notes.",
+      "tags": [
+        "krishna",
+        "kerala mural",
+        "mural painting",
+        "wall art"
+      ],
+      "featured": true,
+      "inStock": true,
+      "createdAt": "2026-09-25"
+    },
+    {
+      "id": "K02",
+      "slug": "ganesha-kerala-mural",
+      "name": "Ganesha Kerala Mural Painting",
+      "category": "kerala-mural",
+      "deity": "ganesha",
+      "price": 4900,
+      "mrp": 5600,
+      "material": "Natural Pigments on Canvas",
+      "dimensions": "9 × 12 inch artwork",
+      "weight": "140 g",
+      "images": [
+        "/products/ganesha-kerala-mural-1.jpg"
+      ],
+      "shortDescription": "Dancing Ganesha in the ornamented Kerala mural idiom, painted with natural earth pigments.",
+      "description": "A dancing Ganesha in the Kerala mural idiom with pepper-shaped eyes and a very ornamented head piece. Painted in natural earth pigments on canvas and fixed with a light varnish. Our most-gifted mural painting for housewarming visits.",
+      "tags": [
+        "ganesha",
+        "kerala mural",
+        "mural painting",
+        "wall art",
+        "griha pravesh"
+      ],
+      "bestSeller": true,
+      "inStock": true,
+      "createdAt": "2026-08-08"
+    },
+    {
+      "id": "P01",
+      "slug": "fiber-venkateswara-idol",
+      "name": "Fibre Venkateswara Idol (Home Temple)",
+      "category": "pooja-idols",
+      "deity": "venkateswara",
+      "price": 650,
+      "mrp": 800,
+      "material": "Fibre with Gold Paint",
+      "dimensions": "4 × 3 × 6 inch",
+      "weight": "280 g",
+      "images": [
+        "/products/fiber-venkateswara-idol-1.jpg",
+        "/products/fiber-venkateswara-idol-2.jpg"
+      ],
+      "shortDescription": "A light, scratch-proof fibre Balaji idol with hand-painted gold detailing — perfect for daily home pooja.",
+      "description": "A light yet scratch-proof fibre Venkateswara idol with hand-painted gold detailing on the namam and kirita. Its moulded base fits bench niches and travel-altar boxes alike, making it a faith-test favourite for hostels and for family visits to далеко Tirumala.",
+      "tags": [
+        "balaji",
+        "venkateswara",
+        "fibre idol",
+        "home temple",
+        "budget"
+      ],
+      "bestSeller": true,
+      "inStock": true,
+      "createdAt": "2026-09-30"
+    },
+    {
+      "id": "P02",
+      "slug": "marble-dust-lakshmi-idol",
+      "name": "Marble Dust Lakshmi Idol with Gold Accents",
+      "category": "pooja-idols",
+      "deity": "lakshmi",
+      "price": 1100,
+      "mrp": 1300,
+      "material": "Marble Dust Composite",
+      "dimensions": "4.5 × 3.5 × 7 inch",
+      "weight": "720 g",
+      "images": [
+        "/products/marble-dust-lakshmi-idol-1.jpg"
+      ],
+      "shortDescription": "A cool marble-dust Lakshmi with 24-carat gold accents on the lotus and coin basket.",
+      "description": "A cool, stone-smooth marble-dust Goddess Lakshmi seated on a lotus, with 24-carat gold accents hand-painted on the coin basket and diadem. Sheen-safe — no chalk peel even after years of daily pooja. Ships wrapped in silk cotton pouch.",
+      "tags": [
+        "lakshmi",
+        "marble",
+        "pooja idol",
+        "griha pravesh"
+      ],
+      "inStock": true,
+      "createdAt": "2026-08-11"
+    },
+    {
+      "id": "B20",
+      "slug": "brass-cow-calf",
+      "name": "Brass Cow with Calf – Kamadhenu Idol",
+      "category": "brass",
+      "deity": "other",
+      "price": 6800,
+      "mrp": 7900,
+      "material": "Solid brass with antique gold finish and embossed kambam artwork",
+      "dimensions": "About 24 cm long, 18 cm tall",
+      "weight": "1.6 kg",
+      "shortDescription": "Kamadhenu — the divine cow of plenty — with her calf, in richly embossed solid brass.",
+      "description": "Kamadhenu with her calf standing under an ornately carved kambam (canopy), finished in warm antique gold. A favourite Vastu piece for the north-east corner and a beautiful Makaravilakku-season gift.",
+      "tags": [
+        "cow",
+        "kamadhenu",
+        "vastu",
+        "brass",
+        "gau mata"
+      ],
+      "featured": false,
+      "bestSeller": true,
+      "inStock": true,
+      "createdAt": "2026-11-09",
+      "images": [
+        "/products/brass-cow-calf-1.jpg",
+        "/products/brass-cow-calf-2.jpg",
+        "/products/brass-cow-calf-3.jpg"
+      ]
+    },
+    {
+      "id": "B21",
+      "slug": "brass-ganesha-wall-hanging",
+      "name": "Brass Ganesha Wall Hanging with Bell",
+      "category": "brass",
+      "deity": "ganesha",
+      "price": 3200,
+      "mrp": 3600,
+      "material": "Solid brass with antique patina and attached temple bell",
+      "dimensions": "About 38 cm tall including the hanging bell",
+      "weight": "900 g",
+      "shortDescription": "Intricate brass Ganesha plaque for the entrance wall, finished with a swinging temple bell.",
+      "description": "A finely chased brass Ganesha head-and-bell wall hanging. Hang it beside the main door or the pooja room entrance so the soft chime greets every visitor. Works beautifully as a wedding or house-warming gift.",
+      "tags": [
+        "wall hanging",
+        "ganesha",
+        "entrance",
+        "bell",
+        "door decor"
+      ],
+      "featured": false,
+      "bestSeller": false,
+      "inStock": true,
+      "createdAt": "2026-11-09",
+      "images": [
+        "/products/brass-ganesha-wall-hanging-1.jpg",
+        "/products/brass-ganesha-wall-hanging-2.jpg",
+        "/products/brass-ganesha-wall-hanging-3.jpg"
+      ]
+    },
+    {
+      "id": "B22",
+      "slug": "brass-urli-decor-bowl",
+      "name": "Brass Urli Decor Bowl – Floating Flowers",
+      "category": "brass",
+      "deity": "other",
+      "price": 3800,
+      "mrp": 4400,
+      "material": "Heavy-gauge solid brass, hand-engraved rim",
+      "dimensions": "31 cm mouth diameter, 12 cm deep",
+      "weight": "2.8 kg",
+      "shortDescription": "Classic brass urli for floating roses, marigolds and tealights at the entrance.",
+      "description": "The welcome-first-sight of a Kerala home: fill the urli with water, float rose petals and two tealights, and place it by the door or on the centre table. Hand-engraved body with a braided-rim finish; also a generous fruit bowl during festivals.",
+      "tags": [
+        "urli",
+        "bowl",
+        "entrance",
+        "onam",
+        "decor"
+      ],
+      "featured": true,
+      "bestSeller": true,
+      "inStock": true,
+      "createdAt": "2026-11-09",
+      "images": [
+        "/products/brass-urli-decor-bowl-1.jpg",
+        "/products/brass-urli-decor-bowl-2.jpg",
+        "/products/brass-urli-decor-bowl-3.jpg"
+      ]
+    },
+    {
+      "id": "B23",
+      "slug": "brass-ashtalakshmi-plate",
+      "name": "Ashtalakshmi Brass Wall Plate (30 cm)",
+      "category": "brass",
+      "deity": "lakshmi",
+      "price": 6400,
+      "material": "Brass deities mounted on a lacquer-finished round panel",
+      "dimensions": "30 cm diameter round panel",
+      "weight": "1.9 kg",
+      "shortDescription": "All eight forms of Goddess Lakshmi engraved in relief on one collectible wall plate.",
+      "description": "Adi, Dhana, Dhanya, Gaja, Santana, Veera, Vijaya and Vidya Lakshmi — the Ashta Lakshmi — rendered in raised brass on a deep-coffee round panel. Comes ready to hang; a treasured Griha Pravesham and Dhanteras gift.",
+      "tags": [
+        "ashtalakshmi",
+        "lakshmi",
+        "wall plate",
+        "dhanteras",
+        "wealth"
+      ],
+      "featured": false,
+      "bestSeller": false,
+      "inStock": true,
+      "createdAt": "2026-11-09",
+      "images": [
+        "/products/brass-ashtalakshmi-plate-1.jpg"
+      ]
+    },
+    {
+      "id": "B24",
+      "slug": "brass-krishna-with-cow",
+      "name": "Brass Krishna with Cow Statue",
+      "category": "brass",
+      "deity": "krishna",
+      "price": 7600,
+      "mrp": 8800,
+      "material": "Solid brass with colourful bead-work garland",
+      "dimensions": "About 34 cm tall including the cow",
+      "weight": "2.4 kg",
+      "shortDescription": "Flute-playing Krishna beside his loveable cow — Gokulam in brass on your altar.",
+      "description": "Krishna stands playing his flute with Kamadhenu at his feet, draped with a hand-strung bead garland. Janmashtami's favourite centrepiece; pairs beautifully with the brass Radha-Krishna pair and vilakku lamps from our brass shelf.",
+      "tags": [
+        "krishna",
+        "cow",
+        "janmashtami",
+        "gokulam",
+        "brass"
+      ],
+      "featured": true,
+      "bestSeller": true,
+      "inStock": true,
+      "createdAt": "2026-11-09",
+      "images": [
+        "/products/brass-krishna-with-cow-1.jpg",
+        "/products/brass-krishna-with-cow-2.jpg",
+        "/products/brass-krishna-with-cow-3.jpg"
+      ]
+    },
+    {
+      "id": "B25",
+      "slug": "brass-lakshmi-kubera-pair",
+      "name": "Brass Lakshmi & Kubera Idol Pair",
+      "category": "brass",
+      "deity": "lakshmi",
+      "price": 8200,
+      "material": "Two-piece solid brass set with fine antique detailing",
+      "dimensions": "About 30 cm tall each piece",
+      "weight": "3.1 kg (the pair)",
+      "shortDescription": "Goddess Lakshmi with Kubera, the treasurer of the gods — a power couple for prosperity.",
+      "description": "Widely kept in business counters and cash cupboards during Dhanteras and Deepavali, this Lakshmi–Kubera pair in ornate antique brass is believed to invite and guard wealth. Sold as a matched set of two statues.",
+      "tags": [
+        "lakshmi",
+        "kubera",
+        "dhanteras",
+        "wealth",
+        "brass"
+      ],
+      "featured": false,
+      "bestSeller": false,
+      "inStock": true,
+      "createdAt": "2026-11-09",
+      "images": [
+        "/products/brass-lakshmi-kubera-pair-1.jpg"
+      ]
+    },
+    {
+      "id": "B26",
+      "slug": "brass-annapakshi-lamp-pair",
+      "name": "Brass Annapakshi Vilakku Lamp Pair",
+      "category": "brass",
+      "deity": "other",
+      "price": 5400,
+      "mrp": 6200,
+      "material": "Solid brass pair with peacock-crowned annam finials",
+      "dimensions": "About 36 cm tall each lamp",
+      "weight": "2.2 kg (the pair)",
+      "shortDescription": "Twin brass lamps crowned with the auspicious annapakshi bird — perfect for weddings and Navaratri kolu.",
+      "description": "The mythical annam (swan) is said to separate milk from water — wisdom from noise. These twin deepams, cast in solid brass with peacock finials, carry that symbolism. Sold as a pair, sized for kolu steps, wedding return gifts and new homes.",
+      "tags": [
+        "annapakshi",
+        "lamp",
+        "vilakku",
+        "navaratri",
+        "wedding"
+      ],
+      "featured": false,
+      "bestSeller": false,
+      "inStock": true,
+      "createdAt": "2026-11-09",
+      "images": [
+        "/products/brass-annapakshi-lamp-pair-1.jpg",
+        "/products/brass-annapakshi-lamp-pair-2.jpg"
+      ]
+    },
+    {
+      "id": "B27",
+      "slug": "brass-ganesha-jhula",
+      "name": "Brass Ganesha Jhula (Swing) Statue",
+      "category": "brass",
+      "deity": "ganesha",
+      "price": 11400,
+      "mrp": 12800,
+      "material": "Solid brass mandap with hanging chains, two bells and sheltering peacocks",
+      "dimensions": "About 40 cm tall, 24 cm wide",
+      "weight": "2.7 kg",
+      "shortDescription": "Lord Ganesha swaying on a grand temple swing under a peacock-carved canopy.",
+      "description": "A showstopper of the brass shelf: Ganesha seated on an intricately cast jhula hung from twin pillars, with chains, bells and hamsa motifs around. A statement piece for the pooja room and one of the best Diwali gifts in our collection.",
+      "tags": [
+        "ganesha",
+        "jhula",
+        "swing",
+        "brass",
+        "diwali"
+      ],
+      "featured": true,
+      "bestSeller": true,
+      "inStock": true,
+      "createdAt": "2026-11-09",
+      "images": [
+        "/products/brass-ganesha-jhula-1.jpg",
+        "/products/brass-ganesha-jhula-2.jpg"
+      ]
+    },
+    {
+      "id": "B28",
+      "slug": "brass-murugan-peacock",
+      "name": "Brass Murugan with Peacock Statue",
+      "category": "brass",
+      "deity": "murugan",
+      "price": 9800,
+      "material": "Solid brass, antique coffee finish",
+      "dimensions": "About 28 cm tall including peacock vahana",
+      "weight": "1.8 kg",
+      "shortDescription": "Lord Murugan on his peacock vahana, vel in hand — Aadi season favourite.",
+      "description": "Hand-cast brass Murugan with his vel and peacock; ideal for Aadi Krithigai, Skanda Sashti and Thai Poosam gifting. Sizes on display limited; WhatsApp us for a variant currently out of display.",
+      "tags": [
+        "murugan",
+        "peacock",
+        "aadi",
+        "skanda sashti",
+        "brass"
+      ],
+      "featured": false,
+      "bestSeller": false,
+      "inStock": true,
+      "createdAt": "2026-11-09",
+      "images": [
+        "/products/brass-murugan-peacock-1.jpg"
+      ]
+    },
+    {
+      "id": "B29",
+      "slug": "thanjavur-shiva-parivar",
+      "name": "Thanjavur Shiva Parivar Painting – Gold Foil",
+      "category": "thanjavur-painting",
+      "deity": "shiva",
+      "price": 16500,
+      "mrp": 18500,
+      "material": "22 kt gold foil on gesso-painted wood panel with teak frame",
+      "dimensions": "12 x 9 inch artwork (plus teak frame)",
+      "weight": "1.2 kg",
+      "shortDescription": "Lord Shiva with Parvati, Ganesha and Murugan together — a full divine family in gold.",
+      "description": "The Shiva Parivar rendered in classical Thanjavur style: 22 kt gold foil over hand-worked gesso embossing, glass-faced in a solid teak frame. Blessings of completeness — suited to wedding and Griha Pravesham gifting.",
+      "tags": [
+        "shiva",
+        "parvati",
+        "thanjavur",
+        "gold foil",
+        "wedding gift"
+      ],
+      "featured": true,
+      "bestSeller": false,
+      "inStock": true,
+      "createdAt": "2026-11-09",
+      "images": [
+        "/products/thanjavur-shiva-parivar-1.jpg"
+      ]
+    },
+    {
+      "id": "B30",
+      "slug": "venkateswara-thayar-black-idol",
+      "name": "Venkateswara with Thayar Idol – Black Finish",
+      "category": "pooja-idols",
+      "deity": "venkateswara",
+      "price": 12500,
+      "material": "Fine black body with gold face, Sridevi and Bhudevi on the chest",
+      "dimensions": "About 30 cm tall",
+      "weight": "3.4 kg",
+      "shortDescription": "A commanding Balaji in black and gold, Sridevi and Bhudevi on the chest.",
+      "description": "Kaliyuga Pratyaksha Daivam in elegant black stone-finish with a serene gold face, hands raised in abhaya-mudra and Shankha–Chakra in gold. A grand home-temple centrepiece.",
+      "tags": [
+        "balaji",
+        "venkateswara",
+        "tirupati",
+        "black idol",
+        "pooja"
+      ],
+      "featured": false,
+      "bestSeller": true,
+      "inStock": true,
+      "createdAt": "2026-11-09",
+      "images": [
+        "/products/venkateswara-thayar-black-idol-1.jpg"
+      ]
+    },
+    {
+      "id": "B31",
+      "slug": "gs-kalash-trio",
+      "name": "German Silver Kalash Trio (Set of 3)",
+      "category": "german-silver",
+      "deity": "other",
+      "price": 2600,
+      "mrp": 3200,
+      "material": "German silver, engraved deity panels",
+      "dimensions": "Nesting sizes roughly 9 / 12 / 15 cm tall",
+      "weight": "1.1 kg (the set)",
+      "shortDescription": "Three graduated kalash pots with Lakshmi–Narayana engraved panels.",
+      "description": "A nested trio of A1-grade silver-tone kalash, each engraved with Lakshmi Narayana panels. Use the set for Griha Pravesham kalasha sthapana, Navaratri kolu arrangement, or as a coffee-table accent with flowers.",
+      "tags": [
+        "kalash",
+        "german silver",
+        "navaratri",
+        "griha pravesham",
+        "set"
+      ],
+      "featured": false,
+      "bestSeller": false,
+      "inStock": true,
+      "createdAt": "2026-11-09",
+      "images": [
+        "/products/gs-kalash-trio-1.jpg"
+      ]
+    },
+    {
+      "id": "B32",
+      "slug": "silver-radha-krishna-arch",
+      "name": "Silver Radha-Krishna Arch Idol",
+      "category": "silver",
+      "deity": "krishna",
+      "price": 12500,
+      "mrp": 14000,
+      "material": "92.5 silver finish over brass, ornate prabhavali arch",
+      "dimensions": "About 30 cm tall on rosewood-polished base",
+      "weight": "1.7 kg",
+      "shortDescription": "Radha-Krishna in shimmering silver under a hand-worked arch: wedding gift favourite.",
+      "description": "Radha leaning into Krishna's flute, in lustrous 92.5 silver finish with a kirtimukh-topped prabhavali. An enduring shelf piece our customers gift at weddings and anniversaries.",
+      "tags": [
+        "radha krishna",
+        "silver",
+        "arch",
+        "wedding gift",
+        "anniversary"
+      ],
+      "featured": true,
+      "bestSeller": true,
+      "inStock": true,
+      "createdAt": "2026-11-09",
+      "images": [
+        "/products/silver-radha-krishna-arch-1.jpg"
+      ]
+    },
+    {
+      "id": "B33",
+      "slug": "wooden-mantapa-perumal",
+      "name": "Teak Mantapa with Perumal – Wooden Temple",
+      "category": "pooja-idols",
+      "deity": "venkateswara",
+      "price": 18500,
+      "material": "Solid teak wood with deity facade and gopuram top",
+      "dimensions": "About 45 cm tall, 26 cm wide",
+      "weight": "4.6 kg",
+      "shortDescription": "A miniature temple in solid teak: gopuram, deepa sthambam and a deity inner shrine.",
+      "description": "Traditional South Indian temple carpentry scaled for your shelf — carved gopuram crown, twin deepa pillars and the inner sanctum facade of Lord Venkateswara. Kept beside pooja cabinets; also presented to temples during Sankrama puja.",
+      "tags": [
+        "teak",
+        "mantapa",
+        "temple wood",
+        "gopuram",
+        "pooja"
+      ],
+      "featured": false,
+      "bestSeller": false,
+      "inStock": true,
+      "createdAt": "2026-11-09",
+      "images": [
+        "/products/wooden-mantapa-perumal-1.jpg"
+      ]
+    },
+    {
+      "id": "B34",
+      "slug": "brass-money-tree",
+      "name": "Brass Kalpavriksha Money Tree in Bowl",
+      "category": "gifts",
+      "deity": "other",
+      "price": 4200,
+      "mrp": 4800,
+      "material": "Brass tree on a solid round urli-style bowl",
+      "dimensions": "About 20 cm tall including the round bowl (19 cm dia)",
+      "weight": "1.4 kg",
+      "shortDescription": "The wish-fulfilling Kalpavriksha tree — office desk and shop-counter favourite.",
+      "description": "Glittering brass Kalpavriksha (the celestial wish-fulfilling tree) cast on its own water-bowl base. Place it on business counters for prosperity and gifting at new ventures; wraps beautifully for corporate gifting.",
+      "tags": [
+        "kalpavriksha",
+        "money tree",
+        "corporate gift",
+        "prosperity",
+        "brass"
+      ],
+      "featured": false,
+      "bestSeller": true,
+      "inStock": true,
+      "createdAt": "2026-11-09",
+      "images": [
+        "/products/brass-money-tree-1.jpg"
+      ]
+    },
+    {
+      "id": "B35",
+      "slug": "brass-lakshmi-kalash-set",
+      "name": "Lakshmi Kalash Pooja Set – Coconut & Mango Leaf",
+      "category": "pooja-idols",
+      "deity": "lakshmi",
+      "price": 2900,
+      "material": "Brass kalash with coconut, mango-leaf toran and kumkum finish",
+      "dimensions": "About 22 cm tall, assembled",
+      "weight": "1.2 kg",
+      "shortDescription": "Ready-assembled kalash set prepared just as tradition requires — coconut, leaves and all.",
+      "description": "The Griha Pravesham / Varalakshmi Vratam ritual centrepiece, conveniently assembled: embossed brass kalash dressed with a swasthika-backed coconut and five mango-leaf toran. Message on WhatsApp to confirm the day's seasonal decoration.",
+      "tags": [
+        "kalash",
+        "varalakshmi",
+        "griha pravesham",
+        "pooja set",
+        "lakshmi"
+      ],
+      "featured": false,
+      "bestSeller": false,
+      "inStock": true,
+      "createdAt": "2026-11-09",
+      "images": [
+        "/products/brass-lakshmi-kalash-set-1.jpg"
+      ]
+    },
+    {
+      "id": "B36",
+      "slug": "brass-shubh-labh-door-hanging",
+      "name": "Brass Shubh–Labh Door Hanging Pair",
+      "category": "gifts",
+      "deity": "other",
+      "price": 1600,
+      "material": "Solid brass castings with a deep red velvet backing",
+      "dimensions": "About 30 cm drop each piece",
+      "weight": "300 g (the pair)",
+      "shortDescription": "Shubh and Labh in brass with their torans — welcome prosperity at the doorway.",
+      "description": "Deepavali's door-hanging brothers: Shubh (goodness) and Labh (profit) in solid brass handiwork on a deep-red velvet backdrop, ready to hang at the entrance. One of our most repeated festival gifts.",
+      "tags": [
+        "shubh labh",
+        "door hanging",
+        "diwali",
+        "festival gift",
+        "brass"
+      ],
+      "featured": false,
+      "bestSeller": false,
+      "inStock": true,
+      "createdAt": "2026-11-09",
+      "images": [
+        "/products/brass-shubh-labh-door-hanging-1.jpg"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Thanjavur Gold-Foil Paintings – placeholder image">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE9B8"/>
+      <stop offset="1" stop-color="#D98B16"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.55">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#g)"/>
+  <rect width="960" height="540" fill="url(#glow)"/>
+  <path d="M 330 484 L 630 484 L 607.5 395.2 L 352.5 395.2 L 585 306.4 L 375 306.4 L 562.5 217.60000000000002 L 397.5 217.60000000000002 L 540 128.8 L 420 128.8 L 517.5 40 L 442.5 40 Z" fill="#5B1A18" opacity="0.12"/>
+  <path d="M 150 92 C 132 88 116 98 112 116 C 109 130 118 142 133 144 C 121 158 124 180 140 190 C 158 202 184 196 192 178 C 196 169 193 158 185 152 C 192 150 198 144 198 136 C 198 122 184 112 170 116 C 160 119 155 128 156 138 M 121 132 C 116 128 110 128 106 132 C 100 137 100 146 106 151 M 165 100 C 171 92 180 90 188 93" fill="none" stroke="#5B1A18" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" transform="translate(325, 115) scale(1.05)"/>
+  <text x="480" y="448" text-anchor="middle" font-family="Georgia, serif" font-size="50" fill="#5B1A18" font-weight="bold">Thanjavur Gold-Foil Paintings</text>
+  <text x="480" y="480" text-anchor="middle" font-family="Verdana, sans-serif" font-size="30" fill="#5B1A18" opacity="0.8">Hero slide 2 — replace with a real photo</text>
+</svg>

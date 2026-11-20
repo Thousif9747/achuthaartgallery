@@ -1,0 +1,456 @@
+@import "tailwindcss";
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   Brand theme — Tailwind CSS v4 tokens.
+   Divine Living palette. Existing utility names map to the new brand colours.
+   ────────────────────────────────────────────────────────────────────────── */
+@theme {
+  --color-cream: #fbf6e9;
+  --color-cream-dark: #f1e8d6;
+  --color-cream-deep: #eaddc3;
+
+  --color-maroon: #124437;
+  --color-maroon-dark: #092e26;
+  --color-maroon-light: #246254;
+
+  --color-gold: #d0aa65;
+  --color-gold-light: #f0d698;
+  --color-gold-deep: #936020;
+
+  --color-brown: #282c23;
+  --color-brown-light: #655d50;
+
+  --font-display: var(--font-playfair), "Georgia", serif;
+  --font-body: var(--font-poppins), system-ui, sans-serif;
+
+  --shadow-card: 0 2px 12px rgb(17 58 47 / 0.08);
+  --shadow-card-hover: 0 14px 32px rgb(17 58 47 / 0.16);
+
+  --animate-fade-up: fade-up 0.5s ease both;
+  --animate-fade-in: fade-in 0.6s ease both;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+}
+
+.divine-header {
+  background: var(--color-cream);
+  border-bottom: 2px solid var(--color-gold);
+}
+
+/* Kolam-inspired borders stay in the outer gutters and never intercept taps. */
+#main-content {
+  position: relative;
+}
+
+#main-content::before,
+#main-content::after {
+  position: absolute;
+  z-index: 2;
+  inset-block: 0;
+  width: 0.65rem;
+  pointer-events: none;
+  content: "";
+  opacity: 0.54;
+  border-inline: 1px solid var(--color-gold-deep);
+  background:
+    radial-gradient(ellipse, transparent 43%, #a77a35 47% 53%, transparent 57%) center top / 0.65rem 0.9rem repeat-y,
+    var(--color-cream-dark);
+}
+
+#main-content::before {
+  inset-inline-start: 0;
+}
+
+#main-content::after {
+  inset-inline-end: 0;
+}
+
+@media (min-width: 1024px) {
+  #main-content::before,
+  #main-content::after {
+    width: 1.05rem;
+    background-size: 0.62rem 1.24rem, auto;
+  }
+}
+
+@media (max-width: 639px) {
+  #main-content::before,
+  #main-content::after {
+    width: 2px;
+    border-inline: 0;
+    background: var(--color-gold-deep);
+    opacity: 0.64;
+  }
+}
+
+.divine-header input {
+  border-color: rgb(229 182 92 / 0.65);
+  background: #fff7e7;
+}
+
+.divine-header button[aria-expanded="true"] {
+  background: var(--color-cream-dark);
+}
+
+#main-content h1:not(#home-heading)::after {
+  content: "";
+  display: block;
+  width: 4rem;
+  height: 0.45rem;
+  margin-top: 0.8rem;
+  background: linear-gradient(var(--color-gold-deep), var(--color-gold-deep)) left center / 100% 1px no-repeat,
+    radial-gradient(ellipse, var(--color-gold-deep) 0 47%, transparent 52%) center / 0.7rem 100% no-repeat;
+}
+
+body > footer {
+  background: linear-gradient(145deg, #124437, #092e26);
+  border-top: 4px double var(--color-gold);
+}
+
+.divine-header nav > a,
+.divine-header nav > div > button,
+.divine-header > div > div > button,
+.divine-header > div > div > a {
+  color: var(--color-maroon-dark);
+}
+
+.divine-header nav > a:hover,
+.divine-header nav > div > button:hover,
+.divine-header > div > div > button:hover,
+.divine-header > div > div > a:hover {
+  background: var(--color-cream-dark);
+}
+
+.home-hero {
+  position: relative;
+  background: var(--color-cream);
+  color: var(--color-maroon-dark);
+}
+
+.home-hero-content {
+  border-block: 1px solid var(--color-gold);
+  background: radial-gradient(ellipse at 50% 0%, #205a49, #092e26 78%);
+  color: var(--color-cream);
+  padding: 1.5rem 1rem 1.25rem;
+  text-align: center;
+}
+
+.hero-diya {
+  position: absolute;
+  bottom: 1.2rem;
+  left: max(1rem, calc(50% - 25rem));
+  width: 3.7rem;
+  height: 3.5rem;
+  pointer-events: none;
+}
+
+.hero-diya-right {
+  right: max(1rem, calc(50% - 25rem));
+  left: auto;
+}
+
+.hero-diya::before {
+  position: absolute;
+  inset: -1rem -1.3rem -0.75rem;
+  background: radial-gradient(ellipse, rgb(255 188 77 / 0.44), transparent 69%);
+  opacity: 0;
+  content: "";
+}
+
+.hero-diya::after {
+  position: absolute;
+  inset: auto 0 0;
+  height: 1.15rem;
+  border-radius: 18% 18% 50% 50% / 22% 22% 90% 90%;
+  background:
+    radial-gradient(ellipse at 50% 0%, #67380f 0 47%, transparent 51%) top / 100% 38% no-repeat,
+    linear-gradient(180deg, #ffdc85 8%, #9d5a16 27%, #e5aa48 52%, #62360f 100%);
+  box-shadow: 0 0.2rem 0.45rem rgb(42 21 6 / 0.45);
+  content: "";
+}
+
+.hero-diya span {
+  position: absolute;
+  z-index: 1;
+  bottom: 0.95rem;
+  left: 47%;
+  width: 0.65rem;
+  height: 1.65rem;
+  border-radius: 90% 8% 65% 44%;
+  background: radial-gradient(ellipse at 38% 76%, #fffbd6 12%, #ffdf72 42%, #f99b30 72%, #e9691a);
+  box-shadow: 0 0 0.9rem 0.15rem rgb(255 176 56 / 0.62);
+  opacity: 0;
+  transform: rotate(12deg);
+  transform-origin: 45% 95%;
+}
+
+.hero-diya.is-lit::before,
+.hero-diya.is-lit span {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-diya.is-lit::before {
+    animation: diya-ignite 700ms ease-out;
+  }
+
+  .hero-diya.is-lit span {
+    animation: diya-flicker 2.8s ease-in-out infinite alternate;
+  }
+
+  .hero-diya-right.is-lit span {
+    animation-delay: -1.4s;
+  }
+}
+
+@keyframes diya-ignite {
+  0% { opacity: 0; transform: scale(0.65); }
+  45% { transform: scale(1.3); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes diya-flicker {
+  0%, 100% { transform: rotate(12deg) scale(1); }
+  35% { transform: rotate(5deg) scale(0.94, 1.07); }
+  72% { transform: rotate(17deg) scale(1.06, 0.93); }
+}
+
+.temple-divider {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 0.75rem;
+  color: var(--color-gold-deep);
+}
+
+.temple-divider::before,
+.temple-divider::after {
+  flex: 1;
+  height: 1px;
+  background: var(--color-gold);
+  content: "";
+}
+
+.temple-divider span {
+  width: 2rem;
+  height: 1.7rem;
+  border: 4px double currentColor;
+  border-bottom: 0;
+  border-radius: 50% 50% 0 0 / 80% 80% 0 0;
+}
+
+.home-hero h1 {
+  letter-spacing: -0.035em;
+}
+
+.home-hero .home-ornament {
+  margin-inline: auto;
+  color: var(--color-gold-light);
+}
+
+.home-hero .home-ornament::before,
+.home-hero .home-ornament::after {
+  background: var(--color-gold);
+}
+
+.divine-primary,
+.divine-secondary {
+  border: 1px solid var(--color-gold);
+  border-radius: 0.5rem;
+}
+
+.divine-primary {
+  background: linear-gradient(145deg, #ffe3a3, #d9a445);
+  color: var(--color-maroon-dark);
+}
+
+.divine-secondary {
+  background: transparent;
+  color: var(--color-cream);
+}
+
+.divine-primary:hover,
+.divine-secondary:hover {
+  filter: brightness(1.15);
+}
+
+.divine-image-caption {
+  padding: 0.375rem 0.75rem;
+  font-size: 0.75rem;
+}
+
+.home-ornament {
+  display: flex;
+  align-items: center;
+  width: min(12rem, 100%);
+  gap: 0.6rem;
+}
+
+.home-ornament::before,
+.home-ornament::after {
+  flex: 1;
+  height: 1px;
+  background: var(--color-gold-deep);
+  content: "";
+}
+
+@media (max-width: 639px) {
+  main:has(.home-hero) ~ .floating-whatsapp {
+    display: none;
+  }
+
+  .divine-image-caption {
+    padding-block: 0;
+  }
+
+  .home-hero-content {
+    padding: 0.85rem 0.75rem 1.55rem;
+  }
+
+  .hero-diya-left {
+    bottom: 0.35rem;
+    left: 0.6rem;
+    transform: scale(0.55);
+    transform-origin: bottom left;
+  }
+
+  .hero-diya-right {
+    display: none;
+  }
+
+  .home-hero-actions .btn {
+    min-height: 2.75rem;
+    padding: 0.45rem 0.65rem;
+    font-size: 0.8rem;
+  }
+
+  .home-hero-actions .btn svg {
+    width: 0.85rem;
+    flex-shrink: 0;
+  }
+}
+
+/* ── Base ─────────────────────────────────────────────────────────────────── */
+html {
+  scroll-behavior: smooth;
+  /* offset in-page anchors for the sticky header */
+  scroll-padding-top: 90px;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-brown);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  /* belt-and-braces: never allow accidental horizontal scroll on tiny screens */
+  overflow-x: clip;
+}
+
+img,
+svg,
+video {
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+}
+
+::selection {
+  background: var(--color-gold);
+  color: var(--color-maroon-dark);
+}
+
+/* Visible keyboard focus everywhere (accessibility) */
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--color-gold-deep);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Hide horizontal scrollbars for carousels */
+@utility scrollbar-hide {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* ── Reusable component classes ───────────────────────────────────────────── */
+/* @utility so component classes may @apply it (Tailwind v4 requirement) */
+@utility btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+  user-select: none;
+  transition: color 0.2s, background-color 0.2s, filter 0.2s;
+}
+
+@layer components {
+  .container-site {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+  .btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+  }
+  .btn-gold {
+    @apply btn bg-maroon text-gold-light hover:bg-maroon-dark;
+  }
+  .btn-green {
+    @apply btn bg-[#08723c] text-white hover:bg-[#075f33];
+  }
+
+  .btn-outline {
+    @apply btn border border-maroon/30 bg-white text-maroon hover:bg-cream-dark;
+  }
+
+  .card {
+    @apply rounded-xl border border-gold-deep/25 bg-[#fffbf2] shadow-card;
+  }
+
+  .input {
+    @apply w-full rounded-lg border border-gold-deep/35 bg-white px-4 py-2.5 text-sm
+      placeholder:text-brown/40 focus:border-gold-deep;
+  }
+
+  .label {
+    @apply mb-1.5 block text-sm font-medium text-brown;
+  }
+
+  /* Brand gradient text (logo wordmark, headings) */
+  .text-gold-gradient {
+    @apply bg-gradient-to-r from-gold-deep via-gold to-gold-light bg-clip-text text-transparent;
+  }
+
+  .bg-gold-gradient {
+    @apply bg-gradient-to-r from-gold to-gold-light;
+  }
+}

@@ -1,0 +1,295 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  DECAP CMS CONFIGURATION — Achyutha Art Gallery admin panel (/admin)
+#  The shop owner logs in here to edit products and site settings. No server
+#  code involved: Decap commits changes to the GitHub repo, and the static
+#  site rebuilds automatically on Netlify/Vercel/Cloudflare.
+# ─────────────────────────────────────────────────────────────────────────────
+
+backend:
+  name: github
+  # ⬇⬇ REPLACE with your own GitHub repository (owner/repo) ⬇⬇
+  repo: YOUR_GITHUB_USERNAME/achyutha-art-gallery
+  branch: main
+
+  # Netlify's GitHub OAuth provider handles the login popup.
+  # (Requires a GitHub OAuth app — see README "Admin login setup".)
+  # NOTE: Netlify's older "Git Gateway" backend is DEPRECATED — do not switch
+  # to git_gateway. Use this GitHub + OAuth setup (or DecapBridge below).
+  base_url: https://api.netlify.com
+  auth_endpoint: auth
+
+  # ── Alternative login WITHOUT a GitHub account (DecapBridge) ──
+  # Comment the github backend above and uncomment this block to let the
+  # owner log in with just an email address:
+  #
+  # backend:
+  #   name: github
+  #   repo: YOUR_GITHUB_USERNAME/achyutha-art-gallery
+  #   branch: main
+  #   base_url: https://auth.decapbridge.com/sites/YOUR_GITHUB_USERNAME-achyutha-art-gallery
+  #   auth_endpoint: oauth
+  #   # DecapBridge injects its own GitHub token; nothing else to configure.
+
+site_url: https://achyutha-art-gallery.netlify.app   # ⬅ CHANGE after deploying
+display_url: https://achyutha-art-gallery.netlify.app # ⬅ CHANGE after deploying
+# publish_mode: editorial_workflow  # use "simple" so publishing is one click
+publish_mode: simple
+
+# Uploaded product photos land next to the placeholder images.
+media_folder: public/products
+public_folder: /products
+
+locale: en
+
+# ── TESTING LOCALLY ──────────────────────────────────────────────────────────
+# Keep this ONLY while developing. `npx decap-server` runs a local proxy and
+# /admin works without any GitHub login. REMOVE this line before deploying!
+local_backend: true
+
+# Friendly, shopkeeper-friendly collections
+collections:
+  # ─────────────────────────────────────────────────────────────────────────
+  #  PRODUCTS — the whole catalogue is ONE JSON file (src/data/products.json)
+  #  with a `products` list. Keeping one file keeps the site's data structure
+  #  identical to the Product type used by the code.
+  # ─────────────────────────────────────────────────────────────────────────
+  - label: "Products"
+    label_singular: "Product"
+    name: "products"
+    files:
+      - label: "Product Catalogue"
+        name: "products"
+        file: "src/data/products.json"
+        editor:
+          preview: false
+        fields:
+          - label: "products"
+            name: "products"
+            label_singular: "product"
+            widget: "list"
+            hint: "All the items shown in the shop. Click 'Add product' to create a new one."
+            add_to_top: false
+            fields:
+              - label: "Product name"
+                name: "name"
+                widget: "string"
+                required: true
+                hint: "E.g. 'Silver Lakshmi Idol on Lotus – 92.5 Hallmarked'. Shown on the card and page title."
+              - label: "URL slug"
+                name: "slug"
+                widget: "string"
+                required: true
+                pattern: ["^[a-z0-9]+(?:-[a-z0-9]+)*$", "lowercase letters, numbers and dashes only"]
+                hint: "lowercase-with-dashes, e.g. 'brass-ganesha-idol'. Must be unique — used in the web address (/product/…)."
+              - label: "ID (optional)"
+                name: "id"
+                widget: "string"
+                required: false
+                hint: "Short unique code like S01, B04, T01. If you leave it empty, the site uses the slug instead — it's fine to leave it empty."
+              - label: "Category"
+                name: "category"
+                widget: "select"
+                required: true
+                options:
+                  - { label: "Silver Items", value: "silver" }
+                  - { label: "German Silver", value: "german-silver" }
+                  - { label: "Brass Items", value: "brass" }
+                  - { label: "Thanjavur Paintings", value: "thanjavur-painting" }
+                  - { label: "Kerala Mural Paintings", value: "kerala-mural" }
+                  - { label: "Pooja Idols", value: "pooja-idols" }
+                  - { label: "Pooja Essentials", value: "pooja-essentials" }
+                  - { label: "Devotional Frames", value: "devotional-frames" }
+                  - { label: "Gifts", value: "gifts" }
+                hint: "Which shelf does this item belong on? Pick the closest match."
+              - label: "God / Deity (optional)"
+                name: "deity"
+                widget: "select"
+                required: false
+                options:
+                  - { label: "— Not a specific god —", value: "" }
+                  - { label: "Lakshmi", value: "lakshmi" }
+                  - { label: "Venkateswara (Balaji)", value: "venkateswara" }
+                  - { label: "Ganesha", value: "ganesha" }
+                  - { label: "Shiva", value: "shiva" }
+                  - { label: "Krishna", value: "krishna" }
+                  - { label: "Murugan", value: "murugan" }
+                  - { label: "Other", value: "other" }
+                hint: "Lets devotees filter by their favourite god in 'Shop by God'."
+              - label: "Price (₹)"
+                name: "price"
+                widget: "number"
+                value_type: "int"
+                min: 0
+                required: true
+                hint: "Price in rupees, numbers only (no commas, no ₹). E.g. 12900"
+              - label: "Sample price"
+                name: "samplePrice"
+                widget: "boolean"
+                required: false
+                hint: "Turn off after confirming the selling price and availability."
+              - label: "MRP — old price (optional)"
+                name: "mrp"
+                widget: "number"
+                value_type: "int"
+                min: 0
+                required: false
+                hint: "Only if you're showing a discount. Must be MORE than the price so the site can calculate '% off'. Leave empty otherwise."
+              - label: "Material"
+                name: "material"
+                widget: "string"
+                required: true
+                hint: "E.g. '92.5 Sterling Silver', 'Solid Brass', 'German Silver'. Shown on the product card."
+              - label: "Sizes / Variants (optional)"
+                name: "sizes"
+                widget: "list"
+                required: false
+                label_singular: "size"
+                collapsed: true
+                hint: "Add one row per size (e.g. 4 inch / 6 inch / 9 inch) WITH ITS OWN PRICE. Leave empty if the item has only one size."
+                fields:
+                  - label: "Size label"
+                    name: "label"
+                    widget: "string"
+                    required: true
+                    hint: "E.g. '6 inch' or '12 × 9 inch'"
+                  - label: "Price for this size (₹)"
+                    name: "price"
+                    widget: "number"
+                    value_type: "int"
+                    min: 0
+                    required: true
+                    hint: "Price in rupees, numbers only."
+              - label: "Dimensions (optional)"
+                name: "dimensions"
+                widget: "string"
+                required: false
+                hint: "E.g. '3 × 3 × 6 inch'. Shown in the specifications box."
+              - label: "Weight (optional)"
+                name: "weight"
+                widget: "string"
+                required: false
+                hint: "E.g. '420 g'. Shown in the specifications box."
+              - label: "Photos"
+                name: "images"
+                widget: "list"
+                required: true
+                min: 1
+                max: 6
+                label_singular: "photo"
+                collapsed: false
+                hint: "Use photos under 1 MB, landscape or square, plain background. First photo is the main one shown on cards."
+                field:
+                  label: "Photo"
+                  name: "image"
+                  widget: "image"
+                  required: true
+                  hint: "JPEG or PNG under 1 MB (the build shrinks bigger ones automatically)."
+              - label: "Short description"
+                name: "shortDescription"
+                widget: "string"
+                required: true
+                hint: "One friendly sentence about the item — shown at the top of the product page and in Google."
+              - label: "Full description"
+                name: "description"
+                widget: "text"
+                required: true
+                hint: "2–4 sentences: what it's made of, when to gift it, anything special."
+              - label: "Search tags"
+                name: "tags"
+                widget: "list"
+                required: false
+                label_singular: "tag"
+                collapsed: true
+                hint: "Helpful words customers might search: lakshmi, hallmarked, griha pravesh gift…"
+                field:
+                  label: "Tag"
+                  name: "tag"
+                  widget: "string"
+                  required: false
+              - label: "Featured"
+                name: "featured"
+                widget: "boolean"
+                default: false
+                hint: "Turn ON to star this item on the home page carousel."
+              - label: "Best seller"
+                name: "bestSeller"
+                widget: "boolean"
+                default: false
+                hint: "Turn ON for items that keep selling out — they get a 'Best Seller' badge."
+              - label: "In stock?"
+                name: "inStock"
+                widget: "boolean"
+                default: true
+                hint: "Turn OFF when the item is sold out — it will show 'Out of Stock' and cannot be added to carts."
+              - label: "Date added"
+                name: "createdAt"
+                widget: "datetime"
+                format: "YYYY-MM-DD"
+                date_format: "YYYY-MM-DD"
+                time_format: false
+                default: "now"
+                required: true
+                hint: "Today's date — used to sort 'Newest first'. Pick today's date when creating an item."
+
+  # ─────────────────────────────────────────────────────────────────────────
+  #  SITE SETTINGS — announcement bar, hero slides, testimonials
+  #  (src/data/settings.json)
+  # ─────────────────────────────────────────────────────────────────────────
+  - label: "Site Settings"
+    name: "settings"
+    files:
+      - label: "Homepage & Notices"
+        name: "settings"
+        file: "src/data/settings.json"
+        editor:
+          preview: false
+        fields:
+          - label: "Announcement bar (top of every page)"
+            name: "announcement"
+            widget: "string"
+            required: true
+            hint: "One short line, e.g. 'Free consultation on WhatsApp | Custom orders accepted'. Keep it under 60 characters so it fits on phones."
+          - label: "Hero slides"
+            name: "heroSlides"
+            widget: "list"
+            label_singular: "slide"
+            collapsed: false
+            hint: "3 big banners shown one after another on the home page. Use photos under 1 MB, wide/landscape."
+            fields:
+              - label: "Photo"
+                name: "image"
+                widget: "image"
+                required: true
+                hint: "Wide photo, ideally 1600×900 or bigger — the build resizes it."
+              - label: "Heading"
+                name: "heading"
+                widget: "string"
+                required: true
+                hint: "Big bold line on the banner, e.g. 'Hallmarked Silver Idols for Your Pooja Room'."
+              - label: "Subheading"
+                name: "subheading"
+                widget: "string"
+                required: true
+                hint: "One supporting line under the heading."
+              - label: "Link when clicked"
+                name: "link"
+                widget: "string"
+                required: true
+                hint: "Where the 'Shop Now' button goes, e.g. /category/silver or a product page."
+          - label: "Customer testimonials"
+            name: "testimonials"
+            widget: "list"
+            label_singular: "testimonial"
+            collapsed: true
+            hint: "Happy-customer quotes shown on the home page. Keep each quote to 2–3 sentences and add the customer's first name + town."
+            fields:
+              - label: "Customer name"
+                name: "name"
+                widget: "string"
+                required: true
+                hint: "E.g. 'Sowmya R., Kolar'."
+              - label: "Their words"
+                name: "text"
+                widget: "text"
+                required: true
+                hint: "The quote itself. Ask before posting someone's words!"

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640" role="img" aria-label="Brass Radha Krishna Pair — Alt – placeholder image">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E0A83C"/>
+      <stop offset="1" stop-color="#FDEBC8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.55">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="640" fill="url(#g)"/>
+  <rect width="640" height="640" fill="url(#glow)"/>
+  <path d="M 170 584 L 470 584 L 447.5 475.2 L 192.5 475.2 L 425 366.4 L 215 366.4 L 402.5 257.6 L 237.5 257.6 L 380 148.8 L 260 148.8 L 357.5 40 L 282.5 40 Z" fill="#5B1A18" opacity="0.12"/>
+  <path d="M 140 90 L 160 90 C 158 108 166 112 172 122 C 180 136 180 158 170 172 C 162 183 138 183 130 172 C 120 158 120 136 128 122 C 134 112 142 108 140 90 Z M 118 96 C 128 88 172 88 182 96 M 128 86 L 172 86 " fill="none" stroke="#5B1A18" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" transform="translate(165, 155) scale(1.05)"/>
+  <text x="320" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="40" fill="#5B1A18" font-weight="bold">Brass Radha Krishna Pair — Alt</text>
+  <text x="320" y="580" text-anchor="middle" font-family="Verdana, sans-serif" font-size="20" fill="#5B1A18" opacity="0.8">Placeholder • drop real photo as brass-radha-krishna-pair-2.svg</text>
+</svg>
