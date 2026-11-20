@@ -11,6 +11,7 @@ import WhatsAppIcon from "./WhatsAppIcon";
 import { formatPrice } from "@/lib/utils";
 import type { CartItem } from "@/lib/types";
 import { useCartStore } from "@/store/cart";
+import { siteConfig } from "@/config/site";
 import {
   buildOrderMessage,
   formatOrderDateTime,
@@ -93,8 +94,7 @@ export default function CheckoutForm() {
     if (!list.length) return;
     const orderId = generateOrderId();
     const dateText = formatOrderDateTime();
-    const base =
-      process.env.NEXT_PUBLIC_SITE_URL ?? "https://achyutha-art-gallery.netlify.app";
+    const base = siteConfig.siteUrl;
 
     const order: OrderMessageData = {
       orderId,

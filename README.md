@@ -137,17 +137,16 @@ Copy `.env.example` → `.env.local`:
 
 ### Testing the admin panel locally
 
-Keep `local_backend: true` in `public/admin/config.yml` (comment it out for production)
-and run:
+Uncomment `local_backend: true` in your local copy of `public/admin/config.yml` and run:
 
 ```bash
 npx decap-server   # or: npm run decap
 npm run dev
-# → http://localhost:3000/admin works without any GitHub login
+# → http://localhost:3000/admin/index.html works without GitHub login
 ```
 
-Add a product, publish, then verify it appears on `/shop` after a refresh. **Remember to
-remove `local_backend: true` before deploying**, otherwise visitors can bypass auth.
+Add a product, publish, then verify it appears on `/shop` after a refresh. Comment out
+`local_backend: true` again before committing the configuration.
 
 ---
 
@@ -204,7 +203,7 @@ Also replace `YOUR_GITHUB_USERNAME/achyutha-art-gallery` in `public/admin/config
 2. Name: “Achyutha Art Gallery CMS”. Homepage URL: `https://yourdomain.com`.
 3. **Authorization callback URL:** `https://api.netlify.com/auth/done`.
 4. Copy the **Client ID** (and generate a **Client Secret**).
-5. On Netlify: Site configuration → **Access control → OAuth** → *Install provider* →
+5. On Netlify: Project configuration → **Security → OAuth** → *Install provider* →
    GitHub → paste Client ID + Client Secret.
 
 **(d) Give the owner write access**

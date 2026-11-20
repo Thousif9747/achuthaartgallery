@@ -7,8 +7,7 @@
 
 backend:
   name: github
-  # ⬇⬇ REPLACE with your own GitHub repository (owner/repo) ⬇⬇
-  repo: YOUR_GITHUB_USERNAME/achyutha-art-gallery
+  repo: Thousif9747/achuthaartgallery
   branch: main
 
   # Netlify's GitHub OAuth provider handles the login popup.
@@ -30,8 +29,8 @@ backend:
   #   auth_endpoint: oauth
   #   # DecapBridge injects its own GitHub token; nothing else to configure.
 
-site_url: https://achyutha-art-gallery.netlify.app   # ⬅ CHANGE after deploying
-display_url: https://achyutha-art-gallery.netlify.app # ⬅ CHANGE after deploying
+site_url: https://newachuthartgallery.netlify.app
+display_url: https://newachuthartgallery.netlify.app
 # publish_mode: editorial_workflow  # use "simple" so publishing is one click
 publish_mode: simple
 
@@ -42,9 +41,8 @@ public_folder: /products
 locale: en
 
 # ── TESTING LOCALLY ──────────────────────────────────────────────────────────
-# Keep this ONLY while developing. `npx decap-server` runs a local proxy and
-# /admin works without any GitHub login. REMOVE this line before deploying!
-local_backend: true
+# Uncomment for local testing with `npm run decap`. Leave commented in production.
+# local_backend: true
 
 # Friendly, shopkeeper-friendly collections
 collections:
