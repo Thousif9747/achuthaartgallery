@@ -11,7 +11,7 @@ export const siteConfig = {
   name: "Achyutha Art Gallery",
   shortName: "Achyutha",
   tagline: "Silver Idols · Thanjavur Paintings · Brass Art · Lighting Photos",
-  logoPath: "/achyutha-gallery-logo.png",
+  logoPath: "/achyutha-gopuram-logo.webp",
 
   /** Contact details */
   phone: {

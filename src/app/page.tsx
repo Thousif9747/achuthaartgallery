@@ -17,6 +17,7 @@ import JsonLd from "@/components/JsonLd";
 import { getBestSellers, getFeaturedProducts, getInStockProducts, getProductBySlug, SETTINGS } from "@/lib/products";
 import { siteConfig, whatsappLink } from "@/config/site";
 import WhatsAppIcon from "@/components/WhatsAppIcon";
+import LogoReveal from "@/components/LogoReveal";
 
 const poojaArrangements = [
   { space: "Shelf", slugs: ["brass-ganesha-idol", "brass-annapakshi-lamp-pair", "silver-ganesha-frame"] },
@@ -105,6 +106,7 @@ export default function HomePage() {
 
   return (
     <>
+      <LogoReveal />
       <JsonLd data={localBusinessJsonLd} />
 
       <section aria-labelledby="home-heading" className="home-hero">

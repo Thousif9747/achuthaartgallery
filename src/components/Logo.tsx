@@ -13,8 +13,8 @@ export default function Logo({ priority = false }: { priority?: boolean }) {
       <Image
         src={siteConfig.logoPath}
         alt=""
-        width={1312}
-        height={1199}
+        width={600}
+        height={400}
         priority={priority}
         className={priority ? "h-14 w-auto sm:h-16" : "h-24 w-auto"}
       />
