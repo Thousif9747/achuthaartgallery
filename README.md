@@ -152,20 +152,25 @@ Add a product, publish, then verify it appears on `/shop` after a refresh. Comme
 
 ## 🚀 Deployment
 
-### Netlify (recommended — primary)
+### Vercel (recommended — primary)
 
-1. Push the project to a GitHub repository (below).
-2. On [netlify.com](https://netlify.com) → **Add new site → Import from GitHub** and pick the repo.
-3. Netlify reads `netlify.toml`: build command `npm run build`, publish directory `out`.
+1. Push the project to GitHub (already done: `Thousif9747/achuthaartgallery`).
+2. On [vercel.com](https://vercel.com) → **Add New → Project → Import** that repo.
+   Framework preset: **Next.js**.
+3. Vercel honours `output: 'export'` and publishes `out/`; `vercel.json` keeps clean URLs
+   (`/about` works without `.html`).
+4. Set the env var `NEXT_PUBLIC_SITE_URL` to the final URL, e.g.
+   `https://achuthaartgallery.vercel.app`.
+5. If your Vercel project name differs, update `site_url`/`display_url` in
+   `public/admin/config.yml` and use that URL when registering DecapBridge below.
+
+### Netlify (alternative — legacy)
+
+1. On [netlify.com](https://netlify.com) → **Add new site → Import from GitHub** and pick the repo.
+2. Netlify reads `netlify.toml`: build command `npm run build`, publish directory `out`.
    Set the env var `NEXT_PUBLIC_SITE_URL` to your final URL (Site settings → Environment).
-4. Connect a custom domain: **Domain management → Add custom domain**, then point your
+3. Connect a custom domain: **Domain management → Add custom domain**, then point your
    domain's nameservers (or an `A`/`CNAME` record) at the Netlify address shown.
-
-### Vercel
-
-- Import the repo, framework preset **Next.js**. Vercel honours `output: 'export'` and
-  publishes `out/`. Set `NEXT_PUBLIC_SITE_URL` and add your domain under Domains.
-  (No extra config needed; `/admin/` resolves automatically.)
 
 ### Cloudflare Pages
 
@@ -181,43 +186,56 @@ Add a product, publish, then verify it appears on `/shop` after a refresh. Comme
 
 ---
 
-## 🔑 Admin login setup (one-time, ~15 minutes)
+## 🔑 Admin login setup on Vercel (one-time, ~15 minutes)
 
-**(a) Create the GitHub repo and push**
+**(a) Deploy first**
 
-```bash
-git init && git add . && git commit -m "Initial site"
-git branch -M main
-git remote add origin https://github.com/YOUR_GITHUB_USERNAME/achyutha-art-gallery.git
-git push -u origin main
+Import `Thousif9747/achuthaartgallery` into Vercel (above). Your live URL is what
+DecapBridge needs — usually `https://achuthaartgallery.vercel.app`.
+
+**(b) Create a free DecapBridge account**
+
+1. Sign up at **https://decapbridge.com/auth/signup**
+2. Dashboard → **Add a site**:
+   - Git provider: **GitHub**
+   - Repository: `Thousif9747/achuthaartgallery`, branch `main`
+   - Decap CMS login URL: `https://<your-vercel-url>/admin/`
+   - Generate a **fine-grained GitHub token** at https://github.com/settings/tokens:
+     repository access = this repo only; permissions **Contents: read/write** and
+     **Pull requests: read/write**. Paste it into DecapBridge.
+   - Auth type: **Classic** (email + password) — simplest for the owner
+3. After creating the site, copy the **site ID** shown in its generated config.
+
+**(c) Put that ID in `public/admin/config.yml`**
+
+Replace `YOUR_SITE_ID` in the `identity_url:` line with the copied ID:
+
+```yaml
+backend:
+  name: git-gateway
+  repo: Thousif9747/achuthaartgallery
+  branch: main
+  identity_url: https://auth.decapbridge.com/sites/<YOUR_SITE_ID>
+  gateway_url: https://gateway.decapbridge.com
 ```
 
-Also replace `YOUR_GITHUB_USERNAME/achyutha-art-gallery` in `public/admin/config.yml`
-(backend.repo) and the `site_url`/`display_url` lines after deploying.
+Commit and push — Vercel auto-rebuilds. (The `site_url`/`display_url` lines should
+already point at your Vercel URL.)
 
-**(b) Deploy on Netlify** as described above (DB of the site + CMS lives in the same repo).
+**(d) Invite the shop owner**
 
-**(c) Create a GitHub OAuth App**
+DecapBridge dashboard → your site → **Manage collaborators** → enter the owner's
+email. They open `https://<your-vercel-url>/admin/`, log in with email + password,
+and can add products / change prices from their phone. No GitHub account needed.
 
-1. GitHub → Settings → Developer settings → **OAuth Apps → New OAuth App**.
-2. Name: “Achyutha Art Gallery CMS”. Homepage URL: `https://yourdomain.com`.
-3. **Authorization callback URL:** `https://api.netlify.com/auth/done`.
-4. Copy the **Client ID** (and generate a **Client Secret**).
-5. On Netlify: Project configuration → **Security → OAuth** → *Install provider* →
-   GitHub → paste Client ID + Client Secret.
+**(e) How publishing works**
 
-**(d) Give the owner write access**
+Owner saves in `/admin` → DecapBridge commits to GitHub → Vercel sees the commit
+and rebuilds automatically (1–2 minutes) → the live site shows the change.
 
-On GitHub (repo → Settings → **Collaborators**) invite the owner's GitHub.username with
-**Write** access. Owners without a personal GitHub account can use DecapBridge instead —
-the alternative backend block is already prepared (commented) in `config.yml`, or use
-[DecapBridge](https://decapbridge.com) docs. Do **not** use Netlify's Git Gateway — it's
-deprecated.
-
-**(e) DecapBridge alternative (email login, no GitHub account)**
-
-Uncomment the DecapBridge block in `public/admin/config.yml` and register the site at
-decapbridge.com. The owner then logs in at `/admin` with just an email + code.
+> The old Netlify-GitHub-OAuth setup is intentionally gone — Netlify's auth
+> endpoint cannot be used by a Vercel-hosted site. DecapBridge is the supported
+> login for this repo. `local_backend: true` must stay commented out in production.
 
 ---
 
@@ -239,7 +257,7 @@ decapbridge.com. The owner then logs in at `/admin` with just an email + code.
 | Problem | Fix |
 |---|---|
 | `/admin` shows a blank page | Open the browser console — the script tag in `public/admin/index.html` (pinned `decap-cms@^3.1.2`) must load from unpkg. Also `local_backend: true` must be REMOVED in production; with it present, use `npm run dev` + `npx decap-server` locally instead. |
-| Login popup blocked or shows GitHub 404 | Allow popups for the site, and re-check the OAuth App's callback URL is exactly `https://api.netlify.com/auth/done`. Also verify `backend.repo` matches the GitHub repo and your Netlify OAuth provider is installed. |
-| Changes don't show on the site | Normal for 1–2 minutes after Publish. If longer: check the deploy log on Netlify, and be sure you clicked **Publish** (not just Save draft). |
+| Login popup blocked or `/admin` shows an auth error | Check the `identity_url` site ID in `public/admin/config.yml` matches the one in your DecapBridge dashboard, and that the registered CMS login URL is exactly `https://<your-vercel-url>/admin/`. |
+| Changes don't show on the site | Normal for 1–2 minutes after saving in `/admin`: DecapBridge commits to GitHub, then Vercel rebuilds. Check the Vercel deploy log if longer. |
 | Build fails with “Found N problem(s) in products.json” | The message lists each offending product and field (duplicate slug/id, negative/missing price, unknown category, empty images, bad slug). Fix the listed fields via /admin or by hand, and re-run `npm run validate-data` to confirm. |
 | Public site fine but admin fails to save | Check repo write permission for the logged-in user, and that the branch name in `config.yml` (`branch: main`) matches the repo's default branch. |

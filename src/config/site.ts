@@ -48,7 +48,7 @@ export const siteConfig = {
    * environment (see .env.example) to override. Used for the product links
    * inside WhatsApp order messages, the sitemap and Open Graph tags.
    */
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://newachuthartgallery.netlify.app",
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://achuthaartgallery.vercel.app",
 
   /** Optional Google Analytics 4 ID (NEXT_PUBLIC_GA_ID) */
   gaId: process.env.NEXT_PUBLIC_GA_ID ?? "",

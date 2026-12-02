@@ -6,31 +6,22 @@
 # ─────────────────────────────────────────────────────────────────────────────
 
 backend:
-  name: github
+  name: git-gateway            # DecapBridge provides the gateway (works on Vercel)
   repo: Thousif9747/achuthaartgallery
   branch: main
 
-  # Netlify's GitHub OAuth provider handles the login popup.
-  # (Requires a GitHub OAuth app — see README "Admin login setup".)
-  # NOTE: Netlify's older "Git Gateway" backend is DEPRECATED — do not switch
-  # to git_gateway. Use this GitHub + OAuth setup (or DecapBridge below).
-  base_url: https://api.netlify.com
-  auth_endpoint: auth
+  # ── Vercel / DecapBridge login ──────────────────────────────────────────────
+  # 1. Sign up FREE at https://decapbridge.com/auth/signup
+  # 2. Add a site: GitHub repo = Thousif9747/achuthaartgallery
+  #    (needs a fine-grained GitHub token: Contents = read/write, Pull requests = read/write)
+  # 3. CMS login URL = https://achuthaartgallery.vercel.app/admin/
+  # 4. Copy the site ID it gives you and replace YOUR_SITE_ID below.
+  # 5. Invite the shop owner by email — they log in with a password, NO GitHub needed.
+  identity_url: https://auth.decapbridge.com/sites/YOUR_SITE_ID
+  gateway_url: https://gateway.decapbridge.com
 
-  # ── Alternative login WITHOUT a GitHub account (DecapBridge) ──
-  # Comment the github backend above and uncomment this block to let the
-  # owner log in with just an email address:
-  #
-  # backend:
-  #   name: github
-  #   repo: YOUR_GITHUB_USERNAME/achyutha-art-gallery
-  #   branch: main
-  #   base_url: https://auth.decapbridge.com/sites/YOUR_GITHUB_USERNAME-achyutha-art-gallery
-  #   auth_endpoint: oauth
-  #   # DecapBridge injects its own GitHub token; nothing else to configure.
-
-site_url: https://newachuthartgallery.netlify.app
-display_url: https://newachuthartgallery.netlify.app
+site_url: https://achuthaartgallery.vercel.app    # ⬅ CHANGE if your Vercel project has a different name
+display_url: https://achuthaartgallery.vercel.app
 # publish_mode: editorial_workflow  # use "simple" so publishing is one click
 publish_mode: simple
 
